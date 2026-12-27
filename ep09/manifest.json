@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep09",
+ "order": 9,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Beförderung",
+ "titleAr": "الترقية",
+ "durationSeconds": 978.58,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23648598,
+   "sha256": "53c7fd31cc1acae71c301ad9c142f4d13c2f4c451c01e63d4dc57e2cba5f861d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16517512,
+   "sha256": "205778f94b485438fa8da29853f3807c536dbf5f8dfae2c2e9092a79e376b8bc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13450693,
+   "sha256": "d4dc5ca6e40992807333cf51d05d7e5d2a47743840f27df31d152f407c14b49a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 203,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "a2117bc6",
+  "prefix": "de-c1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 20903,
+ "arVttSha256": "d8d9d8a394180ced16642d2edeffca4352a03562a94f79c61bf98954845a48ba",
+ "arabicLatinLines": []
+}

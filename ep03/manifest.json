@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep03",
+ "order": 3,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Kritik",
+ "titleAr": "الانتقاد",
+ "durationSeconds": 1103.0,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 27195239,
+   "sha256": "14b97f31f95681d21772aef81167cd8d0b0ded3d5a0fa756af5867dabc78a27c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18862895,
+   "sha256": "190f3a14c80643e7410475f6af691fe7a88e2050656aaf1a10248ce802604c05"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15321266,
+   "sha256": "11212a037b87f06b5691d0acda0142295f3b92d8fa4eae92cd51f60d901a781c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 234,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 234,
+  "ver": "11e5a468",
+  "prefix": "de-c1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 23395,
+ "arVttSha256": "bf6de62fcbbc604f50114ee0f8b37ab912b26b4c599c23e1c72890dddb7deecc",
+ "arabicLatinLines": []
+}

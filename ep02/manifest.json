@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep02",
+ "order": 2,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Entscheidung",
+ "titleAr": "القرار",
+ "durationSeconds": 1123.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 27676069,
+   "sha256": "b25c9b39c0e24f487fe59f77273d19d26e22740674b9b0b716f2531ad43618c7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19323230,
+   "sha256": "a63585884c4f28adf36debb5dfcf3b6bc8c93f8ad67aa898e6a0b0742e622eae"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15699402,
+   "sha256": "34f14e8472c70a86ac58f216ea45bf44a21bdbd1da203fdaa6e4cca1eaadc1c1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 228,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "49f4c67a",
+  "prefix": "de-c1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 23381,
+ "arVttSha256": "755bef0503114ef20b521a0a8cf0d071c6ce18b73da386a87409b3aac0b93a2e",
+ "arabicLatinLines": []
+}

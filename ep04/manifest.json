@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep04",
+ "order": 4,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Journalistin",
+ "titleAr": "الصحفية",
+ "durationSeconds": 1258.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31318566,
+   "sha256": "8e44070420c580fc2f520778609b719c821fd19a5a8f80da52556a0910592f6d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21841542,
+   "sha256": "efbe19e30b69b406e3f293250f3ad0137ddc95c5ec6259db23348a3e02dcedeb"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17735331,
+   "sha256": "8a40e840b38763f4565858e86f8e7b0c8650b7248356f254211aa3816c216c92"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 255,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 255,
+  "ver": "25230686",
+  "prefix": "de-c1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 26754,
+ "arVttSha256": "02beb0c525975003a4f821edb2a3bb5b2345331ca4913b255e9307107a109234",
+ "arabicLatinLines": []
+}

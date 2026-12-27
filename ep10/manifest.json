@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep10",
+ "order": 10,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die erste Ansage",
+ "titleAr": "الإعلان الأول",
+ "durationSeconds": 1019.44,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24763768,
+   "sha256": "2d2e576cb5ff4be02b92d19373bdb0ccf0ab4748393eb3a8c5c8d5402a3fa78b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17298902,
+   "sha256": "1fa4f7f5924eacc6601e515059ee67a2398031d16e02dd7036931d1d47000e36"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14085037,
+   "sha256": "c95943cef06096a719e3c053afa8ad294fb7cfe7be074c10827d7a1c0d708eef"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "f22ee55a",
+  "prefix": "de-c1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 21135,
+ "arVttSha256": "d049d38f1e0f873c61f1ac498092630b0421c0c397a6d5fd3db240ded1d5c8cf",
+ "arabicLatinLines": []
+}

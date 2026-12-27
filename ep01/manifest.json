@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep01",
+ "order": 1,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Leitung",
+ "titleAr": "القيادة",
+ "durationSeconds": 1142.73,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 28095674,
+   "sha256": "5088cb0eda45399584427869fb28fa856c7431fa6f20cc9298cde2e030a054f5"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19577441,
+   "sha256": "b2672c1ef6ee64f57a95c63b1c2a51e35055f406ca4ffceda3f8c353a06f20f5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15931837,
+   "sha256": "bea4427b7e6b4810c8d3407ae7d5b4671c8f1dfce620ee2ed3896a4399628b2f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 241,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 241,
+  "ver": "2e47aa4e",
+  "prefix": "de-c1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 24007,
+ "arVttSha256": "9af9f29f2c3590f284bbbb1ae1ad1ee0097df6ff9b9ba22ec5f83249776bb07b",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,1984 @@
+{
+ "id": "de-c1-ep01",
+ "kind": "podcast",
+ "level": "C1",
+ "order": 1,
+ "titleEn": "Die Leitung",
+ "titleAr": "القيادة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1142.73,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/720.mp4",
+   "bytes": 28095674,
+   "producerVerified": false,
+   "sha256": "5088cb0eda45399584427869fb28fa856c7431fa6f20cc9298cde2e030a054f5"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/480.mp4",
+   "bytes": 19577441,
+   "producerVerified": false,
+   "sha256": "b2672c1ef6ee64f57a95c63b1c2a51e35055f406ca4ffceda3f8c353a06f20f5"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/240.mp4",
+   "bytes": 15931837,
+   "producerVerified": false,
+   "sha256": "bea4427b7e6b4810c8d3407ae7d5b4671c8f1dfce620ee2ed3896a4399628b2f"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/ep01.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C1, Folge eins.",
+   "ar": "هذا المستوى المتقدم الأول، الحلقة الأولى.",
+   "start": 7.87,
+   "end": 11.43
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna bekommt die Leitung eines Projekts. Neunhunderttausend Euro, fünf Menschen, achtzehn Monate.",
+   "ar": "تتولى آنا قيادة مشروع. تسعمئة ألف يورو، خمسة أشخاص، ثمانية عشر شهراً.",
+   "start": 11.78,
+   "end": 19.98
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Und in ihrem Team sitzt ein Mann, der diese Leitung selbst haben wollte.",
+   "ar": "وفي فريقها رجل كان يريد هذه القيادة لنفسه.",
+   "start": 20.33,
+   "end": 25.25
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Leitung».",
+   "ar": "القصة عنوانها «القيادة».",
+   "start": 25.6,
+   "end": 28.44
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um eine Zusage, ein Verfahren, das niemand ändern will, und eine Besprechung, die anders ausgeht, als alle erwarten.",
+   "ar": "الأمر يتعلق بوعد، وإجراء لا يريد أحد تغييره، واجتماع ينتهي على غير ما يتوقع الجميع.",
+   "start": 28.79,
+   "end": 39.07
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 39.42,
+   "end": 44.78
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 45.13,
+   "end": 51.21
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 51.56,
+   "end": 57.24
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.24,
+   "end": 61.0
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Du hast es bekommen?",
+   "ar": "هل حصلتِ عليه؟",
+   "start": 61.35,
+   "end": 62.83
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich habe es bekommen. Schriftlich, mit einer Zahl daneben.",
+   "ar": "حصلت عليه. كتابةً، وبجانبه رقم.",
+   "start": 63.18,
+   "end": 68.18
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Wie hoch?",
+   "ar": "كم؟",
+   "start": 68.53,
+   "end": 70.01
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Neunhunderttausend. Über achtzehn Monate. Und fünf Stellen.",
+   "ar": "تسعمئة ألف. على ثمانية عشر شهراً. وخمس وظائف.",
+   "start": 70.36,
+   "end": 75.76
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das ist kein Projekt mehr. Das ist eine kleine Abteilung.",
+   "ar": "هذا لم يعد مشروعاً. هذا قسم صغير.",
+   "start": 76.11,
+   "end": 79.79
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Das ist eine kleine Abteilung, die nach achtzehn Monaten wieder verschwinden soll.",
+   "ar": "هذا قسم صغير يجب أن يختفي بعد ثمانية عشر شهراً.",
+   "start": 80.14,
+   "end": 85.38
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Und wer sitzt drin?",
+   "ar": "ومن فيه؟",
+   "start": 85.73,
+   "end": 87.53
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Herr Bakkers Nachfolgerin. Eine Frau aus der Buchhaltung. Zwei aus der Technik.",
+   "ar": "خلف السيد باكر. وسيدة من المحاسبة. واثنان من القسم الفني.",
+   "start": 87.88,
+   "end": 94.04
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Und der fünfte?",
+   "ar": "والخامس؟",
+   "start": 94.39,
+   "end": 96.07
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Herr Klein.",
+   "ar": "السيد كلاين.",
+   "start": 96.42,
+   "end": 97.66
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Herr Klein, der die Teamleitung bekommen hat?",
+   "ar": "السيد كلاين الذي حصل على قيادة الفريق؟",
+   "start": 98.01,
+   "end": 101.09
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Herr Klein, der die Teamleitung bekommen hat und der sie immer noch will.",
+   "ar": "السيد كلاين الذي حصل على قيادة الفريق وما زال يريدها.",
+   "start": 101.44,
+   "end": 106.48
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und jetzt arbeitet er unter dir.",
+   "ar": "والآن يعمل تحت إمرتك.",
+   "start": 106.83,
+   "end": 109.47
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Er arbeitet mit mir. So steht es im Papier. «Unter der Leitung von Frau Weber.»",
+   "ar": "يعمل معي. هكذا مكتوب في الورقة. «تحت قيادة السيدة فيبر.»",
+   "start": 109.82,
+   "end": 115.94
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Wie hat er reagiert?",
+   "ar": "وكيف تفاعل؟",
+   "start": 116.29,
+   "end": 118.01
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Er hat gratuliert. Drei Sätze, höflich, fehlerfrei.",
+   "ar": "هنّأني. ثلاث جمل، بأدب، بلا خطأ.",
+   "start": 118.36,
+   "end": 123.32
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Das klingt nicht nach Freude.",
+   "ar": "هذا لا يبدو فرحاً.",
+   "start": 123.67,
+   "end": 126.03
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Es klang nach einem Mann, der weiß, wie man gratuliert.",
+   "ar": "بدا كرجل يعرف كيف يهنئ.",
+   "start": 126.38,
+   "end": 130.02
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 130.37,
+   "end": 131.41
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe mich bedankt und danach zwei Stunden am Fenster gestanden.",
+   "ar": "شكرته ثم وقفت ساعتين عند النافذة.",
+   "start": 131.76,
+   "end": 136.84
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Vor Angst?",
+   "ar": "من الخوف؟",
+   "start": 137.19,
+   "end": 138.59
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Vor Verantwortung. Es ist ein Unterschied.",
+   "ar": "من المسؤولية. هناك فرق.",
+   "start": 138.94,
+   "end": 142.1
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Was ist der Unterschied?",
+   "ar": "ما الفرق؟",
+   "start": 142.45,
+   "end": 144.29
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Angst hat man vor etwas, das kommt. Verantwortung hat man für etwas, das man selbst entschieden hat.",
+   "ar": "الخوف يكون من شيء آت. والمسؤولية تكون عن شيء قررته أنت.",
+   "start": 144.64,
+   "end": 151.32
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Und was ist schlimmer?",
+   "ar": "وأيهما أسوأ؟",
+   "start": 151.67,
+   "end": 153.87
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Die Verantwortung. Sie geht nicht weg, wenn man schläft.",
+   "ar": "المسؤولية. إنها لا تزول عندما ينام المرء.",
+   "start": 154.22,
+   "end": 158.3
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Was ist die erste Aufgabe?",
+   "ar": "وما أول مهمة؟",
+   "start": 158.65,
+   "end": 160.89
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Die erste Aufgabe ist, dass fünf Menschen an dasselbe glauben.",
+   "ar": "أول مهمة هي أن يؤمن خمسة أشخاص بالشيء نفسه.",
+   "start": 161.24,
+   "end": 166.16
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Das klingt einfach.",
+   "ar": "هذا يبدو سهلاً.",
+   "start": 166.51,
+   "end": 168.15
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Es ist die schwerste Aufgabe. Alles andere ist Papier.",
+   "ar": "إنها أصعب مهمة. وكل ما عداها ورق.",
+   "start": 168.5,
+   "end": 172.9
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Und wie macht man das?",
+   "ar": "وكيف يُفعل ذلك؟",
+   "start": 173.25,
+   "end": 175.21
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Indem man zuerst zuhört, statt zuerst zu erklären.",
+   "ar": "بأن يستمع المرء أولاً، لا أن يشرح أولاً.",
+   "start": 175.56,
+   "end": 179.48
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 179.83,
+   "end": 180.95
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Dann sagt man, was man selbst will. Und dann fragt man, wer was dagegen hat.",
+   "ar": "ثم يقول ما يريده هو. ثم يسأل من لديه اعتراض.",
+   "start": 181.3,
+   "end": 187.06
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Das klingt wie eine Methode aus einem Buch.",
+   "ar": "هذا يبدو كطريقة من كتاب.",
+   "start": 187.41,
+   "end": 190.53
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Es ist eine Methode aus einem Buch. Ich habe drei gelesen.",
+   "ar": "إنها طريقة من كتاب. قرأت ثلاثة.",
+   "start": 190.88,
+   "end": 195.16
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und glaubst du ihnen?",
+   "ar": "وهل تصدقينها؟",
+   "start": 195.51,
+   "end": 197.35
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich glaube dem Teil, der sagt: eine Besprechung, in der alle zustimmen, ist keine Besprechung.",
+   "ar": "أصدق الجزء الذي يقول: اجتماع يوافق فيه الجميع ليس اجتماعاً.",
+   "start": 197.7,
+   "end": 204.54
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Und der andere Teil?",
+   "ar": "والجزء الآخر؟",
+   "start": 204.89,
+   "end": 206.57
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Der andere Teil muss man selbst schreiben. Deshalb fange ich am Montag mit einer Frage an.",
+   "ar": "الجزء الآخر يجب أن يكتبه المرء بنفسه. لهذا أبدأ يوم الاثنين بسؤال.",
+   "start": 206.92,
+   "end": 213.4
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 213.75,
+   "end": 218.19
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Anna leitet ein Projekt: neunhunderttausend Euro, fünf Stellen, achtzehn Monate.",
+   "ar": "تقود آنا مشروعاً: تسعمئة ألف يورو، وخمس وظائف، وثمانية عشر شهراً.",
+   "start": 218.54,
+   "end": 225.62
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Herr Klein wollte die Leitung selbst haben.",
+   "ar": "كان السيد كلاين يريد القيادة لنفسه.",
+   "start": 225.97,
+   "end": 228.93
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Er hat gratuliert, höflich und fehlerfrei.",
+   "ar": "هنّأها، بأدب وبلا خطأ.",
+   "start": 229.28,
+   "end": 233.48
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Die schwerste Aufgabe ist, dass fünf Menschen an dasselbe glauben.",
+   "ar": "أصعب مهمة هي أن يؤمن خمسة أشخاص بالشيء نفسه.",
+   "start": 233.83,
+   "end": 238.99
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Eine Besprechung, in der alle zustimmen, ist keine Besprechung.",
+   "ar": "اجتماع يوافق فيه الجميع ليس اجتماعاً.",
+   "start": 239.34,
+   "end": 243.78
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "«Die Leitung» ist die Verantwortung für ein Ganzes.",
+   "ar": "«Die Leitung» هي المسؤولية عن الكل.",
+   "start": 244.13,
+   "end": 247.93
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "«Die Zusage» ist ein Versprechen, das man fest zugesagt hat.",
+   "ar": "«Die Zusage» هي وعد أُكّد بشكل قاطع.",
+   "start": 248.28,
+   "end": 253.52
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "«Indem» zeigt das Mittel: wie macht man etwas? Indem man zuhört.",
+   "ar": "«Indem» تدل على الوسيلة: كيف يفعل المرء شيئاً؟ بأن يستمع.",
+   "start": 253.87,
+   "end": 259.95
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Verantwortung geht nicht weg, wenn man schläft.",
+   "ar": "المسؤولية لا تزول عندما ينام المرء.",
+   "start": 260.95,
+   "end": 263.99
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Und? Wie war die erste Besprechung?",
+   "ar": "وماذا؟ كيف كان الاجتماع الأول؟",
+   "start": 264.34,
+   "end": 266.9
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Neunzig Minuten. Ich hatte eine Stunde geplant.",
+   "ar": "تسعون دقيقة. كنت قد خططت لساعة.",
+   "start": 267.25,
+   "end": 271.45
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Wer hat geredet?",
+   "ar": "ومن تحدث؟",
+   "start": 271.8,
+   "end": 273.6
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich habe zwölf Minuten geredet. Der Rest war Zuhören.",
+   "ar": "تحدثت اثنتي عشرة دقيقة. والباقي كان استماعاً.",
+   "start": 273.95,
+   "end": 278.03
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und wer hat die anderen achtundsiebzig gefüllt?",
+   "ar": "ومن ملأ الثماني والسبعين الأخرى؟",
+   "start": 278.38,
+   "end": 282.14
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Herr Klein. Und die Frau aus der Buchhaltung, die ihm zugestimmt hat.",
+   "ar": "السيد كلاين. والسيدة من المحاسبة التي وافقته.",
+   "start": 282.49,
+   "end": 286.89
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Worum ging es?",
+   "ar": "وما كان الموضوع؟",
+   "start": 287.24,
+   "end": 288.68
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Um das Verfahren. Das Verfahren, das seit elf Jahren so läuft.",
+   "ar": "الإجراء. الإجراء الذي يسير بهذه الطريقة منذ إحدى عشرة سنة.",
+   "start": 289.03,
+   "end": 293.71
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und Herr Klein will es behalten.",
+   "ar": "والسيد كلاين يريد الإبقاء عليه.",
+   "start": 294.06,
+   "end": 296.42
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Herr Klein will es behalten, weil er es eingeführt hat. Er hat es 2015 eingeführt.",
+   "ar": "السيد كلاين يريد الإبقاء عليه لأنه هو من أدخله. أدخله عام 2015.",
+   "start": 296.77,
+   "end": 303.53
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und das ist ein Argument?",
+   "ar": "وهل هذا حجة؟",
+   "start": 303.88,
+   "end": 305.92
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Es ist ein Argument. Es ist nur kein gutes.",
+   "ar": "إنها حجة. لكنها ليست حجة جيدة.",
+   "start": 306.27,
+   "end": 310.27
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Was hast du gesagt?",
+   "ar": "وماذا قلتِ؟",
+   "start": 310.62,
+   "end": 312.26
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Beschreiben Sie mir den Ablauf. Von Anfang bis Ende.»",
+   "ar": "قلت: «صِفوا لي سير العمل. من البداية إلى النهاية.»",
+   "start": 312.61,
+   "end": 318.09
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 318.44,
+   "end": 319.48
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Er hat zwölf Minuten gebraucht. Und in der zwölften hat er selbst gemerkt, dass drei Schritte doppelt sind.",
+   "ar": "احتاج اثنتي عشرة دقيقة. وفي الدقيقة الثانية عشرة لاحظ هو نفسه أن ثلاث خطوات مكررة.",
+   "start": 319.83,
+   "end": 327.39
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Das hast du nicht gesagt.",
+   "ar": "أنتِ لم تقولي ذلك.",
+   "start": 327.74,
+   "end": 329.86
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich habe nichts gesagt. Ich habe nur notiert.",
+   "ar": "لم أقل شيئاً. كتبت فقط.",
+   "start": 330.21,
+   "end": 333.53
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 333.88,
+   "end": 334.84
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Dann hat die Frau aus der Buchhaltung gesagt: «Das ist bei uns auch so.»",
+   "ar": "ثم قالت السيدة من المحاسبة: «هذا عندنا أيضاً.»",
+   "start": 335.19,
+   "end": 340.07
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Und Herr Klein?",
+   "ar": "والسيد كلاين؟",
+   "start": 340.42,
+   "end": 342.18
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Herr Klein hat gesagt: «Das muss man prüfen.»",
+   "ar": "قال السيد كلاين: «يجب التحقق من ذلك.»",
+   "start": 342.53,
+   "end": 346.09
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Das ist ein Nein in drei Wörtern.",
+   "ar": "هذه «لا» في ثلاث كلمات.",
+   "start": 346.44,
+   "end": 349.68
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Das ist ein Vielleicht in drei Wörtern. Ein Nein wäre ehrlicher gewesen.",
+   "ar": "هذه «ربما» في ثلاث كلمات. الـ«لا» كانت ستكون أصدق.",
+   "start": 350.03,
+   "end": 355.79
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 356.14,
+   "end": 357.26
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Gut. Dann prüfen wir es. Bis Freitag, mit Zahlen.»",
+   "ar": "قلت: «جيد. إذاً نتحقق منه. حتى الجمعة، بالأرقام.»",
+   "start": 357.61,
+   "end": 362.85
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 363.2,
+   "end": 364.28
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Dann habe ich gefragt: «Wer prüft es?» Und er hat gesagt: «Ich.»",
+   "ar": "ثم سألت: «من يتحقق؟» فقال: «أنا.»",
+   "start": 364.63,
+   "end": 369.87
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Er prüft seine eigene Arbeit?",
+   "ar": "يتحقق من عمله هو؟",
+   "start": 370.22,
+   "end": 372.66
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Er prüft seine eigene Arbeit. Und wenn er am Freitag sagt, dass alles in Ordnung ist, habe ich ein Problem.",
+   "ar": "يتحقق من عمله هو. وإذا قال يوم الجمعة إن كل شيء على ما يرام، فسأكون في مشكلة.",
+   "start": 373.01,
+   "end": 381.21
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Hast du ihn das gefragt?",
+   "ar": "هل سألتِه ذلك؟",
+   "start": 381.56,
+   "end": 383.6
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Prüfen Sie es, und ich prüfe es auch. Wir tauschen am Freitag.»",
+   "ar": "قلت: «تحقق أنت، وأتحقق أنا أيضاً. نتبادل يوم الجمعة.»",
+   "start": 383.95,
+   "end": 389.91
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Das ist klug.",
+   "ar": "هذا ذكي.",
+   "start": 390.26,
+   "end": 391.74
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Das ist nicht klug. Das ist nur fair. Klug wäre gewesen, es vorher zu sagen.",
+   "ar": "هذا ليس ذكياً. هذا فقط عادل. الذكاء كان أن أقوله قبل ذلك.",
+   "start": 392.09,
+   "end": 398.01
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und der Rest des Teams?",
+   "ar": "وبقية الفريق؟",
+   "start": 398.36,
+   "end": 400.2
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sie haben zugehört. Zum ersten Mal hat niemand auf das Telefon gesehen.",
+   "ar": "أنصتوا. لأول مرة لم ينظر أحد إلى هاتفه.",
+   "start": 400.55,
+   "end": 405.99
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Also war es keine Niederlage.",
+   "ar": "إذاً لم تكن هزيمة.",
+   "start": 406.34,
+   "end": 408.98
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Es war keine Niederlage. Es war ein Anfang, der nach Arbeit aussieht.",
+   "ar": "لم تكن هزيمة. كانت بداية تبدو كعمل.",
+   "start": 409.33,
+   "end": 414.77
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 415.12,
+   "end": 419.16
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Die Besprechung dauerte neunzig Minuten statt sechzig.",
+   "ar": "استمر الاجتماع تسعين دقيقة بدل ستين.",
+   "start": 419.51,
+   "end": 424.03
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Anna hat zwölf Minuten geredet und den Rest zugehört.",
+   "ar": "تحدثت آنا اثنتي عشرة دقيقة واستمعت إلى الباقي.",
+   "start": 424.38,
+   "end": 429.74
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Herr Klein hat das Verfahren 2015 eingeführt.",
+   "ar": "أدخل السيد كلاين الإجراء عام 2015.",
+   "start": 430.09,
+   "end": 434.49
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Beim Beschreiben hat er selbst die doppelten Schritte bemerkt.",
+   "ar": "أثناء الوصف لاحظ هو نفسه الخطوات المكررة.",
+   "start": 434.84,
+   "end": 438.88
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Am Freitag tauschen sie die Ergebnisse.",
+   "ar": "يوم الجمعة يتبادلان النتائج.",
+   "start": 439.23,
+   "end": 442.15
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "«Das Verfahren» ist die feste Reihenfolge der Arbeitsschritte.",
+   "ar": "«Das Verfahren» هو الترتيب الثابت لخطوات العمل.",
+   "start": 442.5,
+   "end": 447.06
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "«Der Ablauf» ist, wie etwas nacheinander passiert.",
+   "ar": "«Der Ablauf» هو كيف يحدث شيء ما بالتتابع.",
+   "start": 447.41,
+   "end": 451.45
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "«Prüfen» heißt: genau ansehen, ob es stimmt.",
+   "ar": "«Prüfen» تعني: أن تنظر بدقة إن كان صحيحاً.",
+   "start": 451.8,
+   "end": 456.24
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Das ist ein Nein in drei Wörtern.",
+   "ar": "هذه «لا» في ثلاث كلمات.",
+   "start": 457.24,
+   "end": 460.0
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und? Wie läuft es?",
+   "ar": "وماذا؟ كيف يسير؟",
+   "start": 460.35,
+   "end": 462.31
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "In der sechsten Woche ist der Zeitplan gerissen.",
+   "ar": "في الأسبوع السادس انفرط الجدول الزمني.",
+   "start": 462.66,
+   "end": 465.66
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 466.01,
+   "end": 467.05
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Ein Lieferant hat zugesagt und dann nicht geliefert. Vier Wochen Verzug.",
+   "ar": "مورد وعد ثم لم يسلّم. تأخير أربعة أسابيع.",
+   "start": 467.4,
+   "end": 472.64
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 472.99,
+   "end": 474.31
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ich habe es drei Tage später erfahren. Von der Technik, nicht von ihm.",
+   "ar": "عرفت بعد ثلاثة أيام. من القسم الفني، لا منه.",
+   "start": 474.66,
+   "end": 480.1
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Von Herrn Klein?",
+   "ar": "من السيد كلاين؟",
+   "start": 480.45,
+   "end": 481.93
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Er hatte die Zuständigkeit für die Lieferanten. Er hat es gewusst und gehofft, dass es nicht auffällt.",
+   "ar": "كانت مسؤوليته عن الموردين. عرف وأمل ألا يُلاحظ الأمر.",
+   "start": 482.28,
+   "end": 489.12
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 489.47,
+   "end": 490.75
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Dann habe ich ihn gefragt, warum er es nicht gesagt hat. Unter vier Augen.",
+   "ar": "ثم سألته لماذا لم يقل. على انفراد.",
+   "start": 491.1,
+   "end": 496.06
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 496.41,
+   "end": 497.57
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Weil ich es noch lösen wollte.»",
+   "ar": "قال: «لأنني أردت حلها أولاً.»",
+   "start": 497.92,
+   "end": 501.32
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Das ist menschlich.",
+   "ar": "هذا إنساني.",
+   "start": 501.67,
+   "end": 503.35
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Das ist menschlich und es ist falsch. Ein Problem, das man verschweigt, wird nicht kleiner, es wird nur später bekannt.",
+   "ar": "هذا إنساني وهو خطأ. المشكلة التي تُخفى لا تصغر، بل يُعرف بها لاحقاً فقط.",
+   "start": 503.7,
+   "end": 511.7
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Was hast du gemacht?",
+   "ar": "وماذا فعلتِ؟",
+   "start": 512.05,
+   "end": 513.65
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Dinge gemacht. Erstens: einen neuen Lieferanten gesucht, mit Vertragsstrafe.",
+   "ar": "فعلت شيئين. أولاً: بحثت عن مورد جديد، مع غرامة تعاقدية.",
+   "start": 514.0,
+   "end": 520.36
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Und zweitens?",
+   "ar": "وثانياً؟",
+   "start": 520.71,
+   "end": 522.55
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Zweitens: eine Regel. Ab jetzt wird jedes Problem am selben Tag gemeldet, auch wenn es noch keine Lösung gibt.",
+   "ar": "ثانياً: قاعدة. من الآن يُبلَّغ عن كل مشكلة في اليوم نفسه، حتى لو لم يكن هناك حل بعد.",
+   "start": 522.9,
+   "end": 531.62
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und die Reaktion?",
+   "ar": "ورد الفعل؟",
+   "start": 531.97,
+   "end": 533.85
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Herr Klein hat gesagt: «Dann stehen wir jeden Tag als Versager da.»",
+   "ar": "قال السيد كلاين: «حينها نبدو كل يوم كفاشلين.»",
+   "start": 534.2,
+   "end": 539.4
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 539.75,
+   "end": 540.75
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Nein. Wir stehen jeden Tag als Leute da, die es wissen.»",
+   "ar": "قلت: «لا. نبدو كل يوم كأناس يعرفون.»",
+   "start": 541.1,
+   "end": 546.94
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 547.29,
+   "end": 548.45
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Dann bin ich zu Frau Reuter gegangen. Mit dem Verzug, den Kosten und zwei Möglichkeiten.",
+   "ar": "ثم ذهبت إلى السيدة رويتر. بالتأخير، والتكاليف، وباحتمالين.",
+   "start": 548.8,
+   "end": 554.92
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Und sie?",
+   "ar": "وهي؟",
+   "start": 555.27,
+   "end": 556.59
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Sie kommen mit einem Problem und mit zwei Lösungen. Das ist der Unterschied.»",
+   "ar": "قالت: «تأتين بمشكلة ومعها حلّان. هذا هو الفرق.»",
+   "start": 556.94,
+   "end": 563.22
+  },
+  {
+   "n": 135,
+   "speaker": "Jonas",
+   "en": "Das ist ein Lob.",
+   "ar": "هذا ثناء.",
+   "start": 563.57,
+   "end": 565.13
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Das ist ein Lob, das drei Wochen Arbeit gekostet hat.",
+   "ar": "هذا ثناء كلف ثلاثة أسابيع من العمل.",
+   "start": 565.48,
+   "end": 569.44
+  },
+  {
+   "n": 137,
+   "speaker": "Jonas",
+   "en": "Und Herr Klein?",
+   "ar": "والسيد كلاين؟",
+   "start": 569.79,
+   "end": 571.55
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Er ist am Freitag in mein Zimmer gekommen. Ohne anzuklopfen.",
+   "ar": "جاء يوم الجمعة إلى مكتبي. دون أن يطرق الباب.",
+   "start": 571.9,
+   "end": 576.86
+  },
+  {
+   "n": 139,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 577.21,
+   "end": 578.09
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Ich war wütend, dass Sie die Leitung bekommen haben. Nicht weil Sie es nicht können. Weil ich es wollte.»",
+   "ar": "قال: «كنت غاضباً لأنك حصلتِ على القيادة. لا لأنك لا تستطيعينها. بل لأنني أردتها.»",
+   "start": 578.44,
+   "end": 587.08
+  },
+  {
+   "n": 141,
+   "speaker": "Jonas",
+   "en": "Das ist ein Satz, den man selten hört.",
+   "ar": "هذه جملة نادراً ما تُسمع.",
+   "start": 587.43,
+   "end": 590.35
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Ich weiß. Und ich brauche Sie trotzdem.»",
+   "ar": "قلت: «أعرف. وما زلت أحتاجك.»",
+   "start": 590.7,
+   "end": 595.02
+  },
+  {
+   "n": 143,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 595.37,
+   "end": 596.49
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Er hat gelacht. Und dann hat er gesagt: «Dann arbeiten wir.»",
+   "ar": "ضحك. ثم قال: «إذاً نعمل.»",
+   "start": 596.84,
+   "end": 601.76
+  },
+  {
+   "n": 145,
+   "speaker": "Jonas",
+   "en": "Sag den Satz für heute.",
+   "ar": "قولي جملة اليوم.",
+   "start": 602.11,
+   "end": 604.35
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Ich leite nicht, weil ich es kann. Ich leite, weil ich es tue.",
+   "ar": "لا أقود لأنني أستطيع. أقود لأنني أفعلها.",
+   "start": 604.7,
+   "end": 609.62
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 609.97,
+   "end": 613.93
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "In der sechsten Woche ist der Zeitplan gerissen.",
+   "ar": "في الأسبوع السادس انفرط الجدول الزمني.",
+   "start": 614.28,
+   "end": 617.72
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ein Lieferant hat nicht geliefert. Vier Wochen Verzug.",
+   "ar": "مورد لم يسلّم. تأخير أربعة أسابيع.",
+   "start": 618.07,
+   "end": 622.39
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Herr Klein hat es gewusst und es nicht gesagt.",
+   "ar": "عرف السيد كلاين ولم يقل.",
+   "start": 622.74,
+   "end": 626.42
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ein Problem, das man verschweigt, wird nur später bekannt.",
+   "ar": "المشكلة التي تُخفى يُعرف بها لاحقاً فقط.",
+   "start": 626.77,
+   "end": 631.37
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Sie ist mit einem Problem und zwei Lösungen gekommen.",
+   "ar": "جاءت بمشكلة ومعها حلّان.",
+   "start": 631.72,
+   "end": 635.68
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "«Die Zuständigkeit» heißt: wer für etwas verantwortlich ist.",
+   "ar": "«Die Zuständigkeit» تعني: من المسؤول عن شيء.",
+   "start": 636.03,
+   "end": 640.43
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "«Der Verzug» heißt: es dauert länger als geplant.",
+   "ar": "«Der Verzug» تعني: أن يستغرق الأمر وقتاً أطول من المخطط.",
+   "start": 640.78,
+   "end": 645.78
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "«Verschweigen» heißt: etwas absichtlich nicht sagen.",
+   "ar": "«Verschweigen» تعني: أن تمتنع عمداً عن قول شيء.",
+   "start": 646.13,
+   "end": 650.41
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich brauche Sie trotzdem.",
+   "ar": "ما زلت أحتاجك.",
+   "start": 651.41,
+   "end": 653.41
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 653.76,
+   "end": 658.68
+  },
+  {
+   "n": 158,
+   "speaker": "Jonas",
+   "en": "Wie hoch ist das Budget?",
+   "ar": "كم تبلغ الميزانية؟",
+   "start": 659.03,
+   "end": 661.35
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Neunhunderttausend Euro für achtzehn Monate.",
+   "ar": "تسعمئة ألف يورو لثمانية عشر شهراً.",
+   "start": 661.7,
+   "end": 665.46
+  },
+  {
+   "n": 160,
+   "speaker": "Jonas",
+   "en": "Wer wollte die Leitung außerdem?",
+   "ar": "ومن كان يريد القيادة أيضاً؟",
+   "start": 665.81,
+   "end": 668.17
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Herr Klein. Er hat das Verfahren 2015 eingeführt.",
+   "ar": "السيد كلاين. هو من أدخل الإجراء عام 2015.",
+   "start": 668.52,
+   "end": 673.08
+  },
+  {
+   "n": 162,
+   "speaker": "Jonas",
+   "en": "Was ist in der sechsten Woche passiert?",
+   "ar": "وماذا حدث في الأسبوع السادس؟",
+   "start": 673.43,
+   "end": 676.23
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Ein Lieferant ist ausgefallen. Vier Wochen Verzug.",
+   "ar": "تخلف مورد. تأخير أربعة أسابيع.",
+   "start": 676.58,
+   "end": 680.7
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 681.05,
+   "end": 684.01
+  },
+  {
+   "n": 165,
+   "speaker": "Jonas",
+   "en": "Wie hoch ist das Budget?",
+   "ar": "كم تبلغ الميزانية؟",
+   "start": 684.36,
+   "end": 686.64
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Neunhunderttausend Euro für achtzehn Monate.",
+   "ar": "تسعمئة ألف يورو لثمانية عشر شهراً.",
+   "start": 686.99,
+   "end": 691.35
+  },
+  {
+   "n": 167,
+   "speaker": "Jonas",
+   "en": "Wer wollte die Leitung außerdem?",
+   "ar": "ومن كان يريد القيادة أيضاً؟",
+   "start": 691.7,
+   "end": 694.46
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Herr Klein. Er hat das Verfahren 2015 eingeführt.",
+   "ar": "السيد كلاين. هو من أدخل الإجراء عام 2015.",
+   "start": 694.81,
+   "end": 699.53
+  },
+  {
+   "n": 169,
+   "speaker": "Jonas",
+   "en": "Was ist in der sechsten Woche passiert?",
+   "ar": "وماذا حدث في الأسبوع السادس؟",
+   "start": 699.88,
+   "end": 703.12
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ein Lieferant ist ausgefallen. Vier Wochen Verzug.",
+   "ar": "تخلف مورد. تأخير أربعة أسابيع.",
+   "start": 703.47,
+   "end": 707.55
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 707.9,
+   "end": 714.18
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Wie viele Menschen arbeiten im Projekt? Ihre Runde.",
+   "ar": "كم شخصاً يعملون في المشروع؟ دوركم.",
+   "start": 714.53,
+   "end": 719.05
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Fünf, mit Anna als Leiterin.",
+   "ar": "خمسة، وآنا هي القائدة.",
+   "start": 724.73,
+   "end": 727.89
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Wie lange hat Anna in der ersten Besprechung geredet? Ihre Runde.",
+   "ar": "وكم تحدثت آنا في الاجتماع الأول؟ دوركم.",
+   "start": 728.24,
+   "end": 733.2
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Zwölf Minuten. Den Rest hat sie zugehört.",
+   "ar": "اثنتي عشرة دقيقة. والباقي استمعت فيه.",
+   "start": 738.88,
+   "end": 742.6
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Wer hat den Verzug zuerst gewusst? Ihre Runde.",
+   "ar": "ومن عرف التأخير أولاً؟ دوركم.",
+   "start": 742.95,
+   "end": 747.35
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Herr Klein. Er hat drei Tage geschwiegen.",
+   "ar": "السيد كلاين. صمت ثلاثة أيام.",
+   "start": 753.03,
+   "end": 756.91
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Was hat Frau Reuter gelobt? Ihre Runde.",
+   "ar": "وماذا أثنت السيدة رويتر عليه؟ دوركم.",
+   "start": 757.26,
+   "end": 760.98
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Dass Anna mit einem Problem und zwei Lösungen kommt.",
+   "ar": "أن آنا تأتي بمشكلة ومعها حلّان.",
+   "start": 761.98,
+   "end": 765.94
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: Konnektoren auf diesem Niveau. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: أدوات الربط في هذا المستوى. استمعوا إلى الأمثلة.",
+   "start": 766.29,
+   "end": 771.65
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Obgleich er die Zahlen kannte, hat er geschwiegen.",
+   "ar": "مع أنه كان يعرف الأرقام، فقد صمت.",
+   "start": 772.0,
+   "end": 775.76
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Wenngleich das Verfahren alt ist, hat es einen Vorteil: alle kennen es.",
+   "ar": "وإن كان الإجراء قديماً، فله ميزة: الجميع يعرفه.",
+   "start": 776.11,
+   "end": 781.83
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Wir melden es sofort, zumal die Kosten steigen.",
+   "ar": "نبلّغ به فوراً، خاصة أن التكاليف ترتفع.",
+   "start": 782.18,
+   "end": 786.26
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Sofern der Lieferant zustimmt, bleibt der Zeitplan.",
+   "ar": "بشرط أن يوافق المورد، يبقى الجدول الزمني.",
+   "start": 786.61,
+   "end": 790.41
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "«Obgleich» und «wenngleich» sind schriftlicher als «obwohl» und bedeuten dasselbe.",
+   "ar": "«Obgleich» و«wenngleich» أكثر رسمية من «obwohl» وتعنيان الشيء نفسه.",
+   "start": 790.76,
+   "end": 796.92
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "«Zumal» verstärkt einen Grund: besonders weil.",
+   "ar": "«Zumal» تقوّي سبباً: خاصة لأن.",
+   "start": 797.27,
+   "end": 801.15
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "«Sofern» ist eine Bedingung: nur wenn.",
+   "ar": "«Sofern» شرط: فقط إذا.",
+   "start": 801.5,
+   "end": 805.18
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sofern der Lieferant zustimmt, bleibt der Zeitplan.",
+   "ar": "ومرة أخرى: بشرط أن يوافق المورد، يبقى الجدول الزمني.",
+   "start": 806.18,
+   "end": 811.46
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 811.81,
+   "end": 816.73
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Ich leite ein Projekt mit fünf Menschen.",
+   "ar": "أقود مشروعاً مع خمسة أشخاص.",
+   "start": 817.08,
+   "end": 820.16
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Herr Klein wollte die Leitung selbst haben.",
+   "ar": "كان السيد كلاين يريد القيادة لنفسه.",
+   "start": 820.51,
+   "end": 823.71
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Ich habe zwölf Minuten geredet und zugehört.",
+   "ar": "تحدثت اثنتي عشرة دقيقة واستمعت.",
+   "start": 824.06,
+   "end": 828.1
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Eine Besprechung, in der alle zustimmen, ist keine Besprechung.",
+   "ar": "اجتماع يوافق فيه الجميع ليس اجتماعاً.",
+   "start": 828.45,
+   "end": 833.01
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "In der sechsten Woche ist der Zeitplan gerissen.",
+   "ar": "في الأسبوع السادس انفرط الجدول الزمني.",
+   "start": 833.36,
+   "end": 836.56
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Ein Problem, das man verschweigt, wird nur später bekannt.",
+   "ar": "المشكلة التي تُخفى يُعرف بها لاحقاً فقط.",
+   "start": 836.91,
+   "end": 841.91
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Ich brauche Sie trotzdem.",
+   "ar": "ما زلت أحتاجك.",
+   "start": 842.26,
+   "end": 844.38
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Ich leite, weil ich es tue.",
+   "ar": "أقود لأنني أفعلها.",
+   "start": 845.38,
+   "end": 847.66
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für die erste Besprechung eines Projekts.",
+   "ar": "التمرين الأخير: ست جمل لأول اجتماع في مشروع.",
+   "start": 848.01,
+   "end": 854.01
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Ich möchte zuerst hören, wie der Ablauf heute aussieht.",
+   "ar": "أريد أن أسمع أولاً كيف يسير العمل اليوم.",
+   "start": 854.36,
+   "end": 858.32
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Beschreiben Sie mir den Weg von Anfang bis Ende.",
+   "ar": "صِفوا لي الطريق من البداية إلى النهاية.",
+   "start": 858.67,
+   "end": 862.19
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Obgleich das Verfahren alt ist, kennt es jeder.",
+   "ar": "مع أن الإجراء قديم، فالجميع يعرفه.",
+   "start": 862.54,
+   "end": 866.38
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Probleme melden wir am selben Tag, auch ohne Lösung.",
+   "ar": "نبلّغ عن المشكلات في اليوم نفسه، حتى دون حل.",
+   "start": 866.73,
+   "end": 871.01
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Sofern die Zahlen stimmen, ändern wir im März.",
+   "ar": "بشرط أن تصح الأرقام، نغيّر في مارس.",
+   "start": 871.36,
+   "end": 875.2
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Und ich sage am Ende, was ich selbst entschieden habe.",
+   "ar": "وفي النهاية أقول ما قررته أنا بنفسي.",
+   "start": 875.55,
+   "end": 878.99
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 879.34,
+   "end": 885.82
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich leite ein Projekt mit fünf Menschen.",
+   "ar": "الجملة الأولى: أقود مشروعاً مع خمسة أشخاص.",
+   "start": 886.17,
+   "end": 891.13
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich leite ein Projekt mit fünf Menschen. Ihre Runde.",
+   "ar": "ومرة أخرى: أقود مشروعاً مع خمسة أشخاص. دوركم.",
+   "start": 891.48,
+   "end": 898.68
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Herr Klein wollte die Leitung selbst haben.",
+   "ar": "الجملة الثانية: كان السيد كلاين يريد القيادة لنفسه.",
+   "start": 904.36,
+   "end": 908.92
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Noch einmal: Herr Klein wollte die Leitung selbst haben. Ihre Runde.",
+   "ar": "ومرة أخرى: كان السيد كلاين يريد القيادة لنفسه. دوركم.",
+   "start": 909.27,
+   "end": 914.91
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Nummer drei. Beschreiben Sie mir den Ablauf.",
+   "ar": "الجملة الثالثة: صِفوا لي سير العمل.",
+   "start": 920.59,
+   "end": 924.11
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Noch einmal: Beschreiben Sie mir den Ablauf. Ihre Runde.",
+   "ar": "ومرة أخرى: صِفوا لي سير العمل. دوركم.",
+   "start": 924.46,
+   "end": 928.98
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Nummer vier. Eine Besprechung, in der alle zustimmen, ist keine Besprechung.",
+   "ar": "الجملة الرابعة: اجتماع يوافق فيه الجميع ليس اجتماعاً.",
+   "start": 934.66,
+   "end": 940.06
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Noch einmal: Eine Besprechung, in der alle zustimmen, ist keine Besprechung. Ihre Runde.",
+   "ar": "ومرة أخرى: اجتماع يوافق فيه الجميع ليس اجتماعاً. دوركم.",
+   "start": 940.41,
+   "end": 947.29
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Nummer fünf. In der sechsten Woche ist der Zeitplan gerissen.",
+   "ar": "الجملة الخامسة: في الأسبوع السادس انفرط الجدول الزمني.",
+   "start": 952.97,
+   "end": 957.73
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Noch einmal: In der sechsten Woche ist der Zeitplan gerissen. Ihre Runde.",
+   "ar": "ومرة أخرى: في الأسبوع السادس انفرط الجدول الزمني. دوركم.",
+   "start": 958.08,
+   "end": 964.0
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Probleme melden wir am selben Tag.",
+   "ar": "الجملة السادسة: نبلّغ عن المشكلات في اليوم نفسه.",
+   "start": 969.68,
+   "end": 974.24
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Noch einmal: Probleme melden wir am selben Tag. Ihre Runde.",
+   "ar": "ومرة أخرى: نبلّغ عن المشكلات في اليوم نفسه. دوركم.",
+   "start": 974.59,
+   "end": 980.07
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Obgleich das Verfahren alt ist, kennt es jeder.",
+   "ar": "الجملة السابعة: مع أن الإجراء قديم، فالجميع يعرفه.",
+   "start": 985.75,
+   "end": 991.11
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Noch einmal: Obgleich das Verfahren alt ist, kennt es jeder. Ihre Runde.",
+   "ar": "ومرة أخرى: مع أن الإجراء قديم، فالجميع يعرفه. دوركم.",
+   "start": 991.46,
+   "end": 998.02
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Nummer acht. Sofern der Lieferant zustimmt, bleibt der Zeitplan.",
+   "ar": "الجملة الثامنة: بشرط أن يوافق المورد، يبقى الجدول الزمني.",
+   "start": 1003.7,
+   "end": 1009.18
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sofern der Lieferant zustimmt, bleibt der Zeitplan. Ihre Runde.",
+   "ar": "ومرة أخرى: بشرط أن يوافق المورد، يبقى الجدول الزمني. دوركم.",
+   "start": 1009.53,
+   "end": 1016.33
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich brauche Sie trotzdem.",
+   "ar": "الجملة التاسعة: ما زلت أحتاجك.",
+   "start": 1022.01,
+   "end": 1025.45
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich brauche Sie trotzdem. Ihre Runde.",
+   "ar": "ومرة أخرى: ما زلت أحتاجك. دوركم.",
+   "start": 1025.8,
+   "end": 1030.08
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich leite, weil ich es tue.",
+   "ar": "الجملة العاشرة: أقود لأنني أفعلها.",
+   "start": 1035.76,
+   "end": 1040.12
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich leite, weil ich es tue. Ihre Runde.",
+   "ar": "ومرة أخرى: أقود لأنني أفعلها. دوركم.",
+   "start": 1041.12,
+   "end": 1046.64
+  },
+  {
+   "n": 226,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 1052.32,
+   "end": 1055.4
+  },
+  {
+   "n": 227,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreibt einen Ablauf aus Ihrer Arbeit in fünf Sätzen, von Anfang bis Ende.",
+   "ar": "المهمة الأولى: صِفوا إجراءً من عملكم في خمس جمل، من البداية إلى النهاية.",
+   "start": 1055.75,
+   "end": 1063.03
+  },
+  {
+   "n": 228,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «obgleich», «zumal» und «sofern».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«obgleich» و«zumal» و«sofern».",
+   "start": 1063.38,
+   "end": 1069.62
+  },
+  {
+   "n": 229,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich leite, weil ich es tue» laut und ruhig.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «أقود لأنني أفعلها» بصوت عالٍ وبهدوء.",
+   "start": 1069.97,
+   "end": 1078.37
+  },
+  {
+   "n": 230,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 1078.72,
+   "end": 1084.52
+  },
+  {
+   "n": 231,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 1084.87,
+   "end": 1089.51
+  },
+  {
+   "n": 232,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 1089.86,
+   "end": 1094.58
+  },
+  {
+   "n": 233,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge muss Anna eine Entscheidung treffen, die einen Menschen betrifft, und sie trifft sie allein.",
+   "ar": "في الحلقة القادمة يجب على آنا أن تتخذ قراراً يخص إنساناً، وتتخذه وحدها.",
+   "start": 1094.93,
+   "end": 1102.29
+  },
+  {
+   "n": 234,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 1102.64,
+   "end": 1107.6
+  },
+  {
+   "n": 235,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 1107.95,
+   "end": 1113.95
+  },
+  {
+   "n": 236,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 1114.3,
+   "end": 1118.7
+  },
+  {
+   "n": 237,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الأول.",
+   "start": 1119.05,
+   "end": 1123.97
+  },
+  {
+   "n": 238,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 1124.32,
+   "end": 1128.04
+  },
+  {
+   "n": 239,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 1128.39,
+   "end": 1133.99
+  },
+  {
+   "n": 240,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1134.34,
+   "end": 1138.82
+  },
+  {
+   "n": 241,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 1139.17,
+   "end": 1142.73
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 241,
+  "ver": "2e47aa4e",
+  "prefix": "de-c1-ep01"
+ }
+}

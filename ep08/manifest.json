@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep08",
+ "order": 8,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Im Zug",
+ "titleAr": "في القطار",
+ "durationSeconds": 1002.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24152239,
+   "sha256": "fe595639b5f9844840ced08dbc0ba93cb6950566324b489e41a2332ba369cac8"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16951502,
+   "sha256": "b39208b7fc03b25ad2ef027c3e52abbbd8ff134303977ba4174813a01e14a4cd"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13846581,
+   "sha256": "9045185d64d8b05c0b95f60e95cce015e878ee4be531293a41fe840e32d1f1bf"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 199,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 199,
+  "ver": "0d24539d",
+  "prefix": "de-c1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 20756,
+ "arVttSha256": "a8fb0af86ad469651ba053989bd859d3f55ff7edf221bdaac4539d14e3ce049d",
+ "arabicLatinLines": []
+}

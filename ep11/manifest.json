@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep11",
+ "order": 11,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Keine Antwort",
+ "titleAr": "لا رد",
+ "durationSeconds": 979.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23552956,
+   "sha256": "3abef7d62c467666a1ec7675d8c72687dd85539b6b388064d2500debf63e81fa"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16541782,
+   "sha256": "107280c20bfa5aea849439db79540bea7e91c92e62b78bd607c09bc2b7f5a51d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13491180,
+   "sha256": "ab9f216e6503d1ace3ce68e3483ac1012e03308bdbedcc6b44f8298a32940522"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "33cbc6a9",
+  "prefix": "de-c1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 20275,
+ "arVttSha256": "d48e9b3e81c51b6717a81ec28ec26a20c3218206df7c37032749be3222693715",
+ "arabicLatinLines": []
+}

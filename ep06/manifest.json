@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep06",
+ "order": 6,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Neue",
+ "titleAr": "الزميلة الجديدة",
+ "durationSeconds": 1067.58,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25862304,
+   "sha256": "df9f7d110e98f6be82b34ac9e3d7bc7e153296426e5cda607c5c129e4737e5a7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18096339,
+   "sha256": "ce681f9a1648c1340d586765563a89c847d1088d00b9d382e4716fa5d6b9a34f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14769388,
+   "sha256": "6129966087543ef3a6d867baedc7ae63d9eb03dc2f657f579688c947efd10b99"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 215,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 215,
+  "ver": "bb763b61",
+  "prefix": "de-c1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 22292,
+ "arVttSha256": "e010514a0588132897d6a59ba33d1e0715b197a3e130c014d8ed9b934e74ddd0",
+ "arabicLatinLines": []
+}

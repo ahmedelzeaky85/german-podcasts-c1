@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep07",
+ "order": 7,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Absage",
+ "titleAr": "الرفض",
+ "durationSeconds": 1077.52,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 26081774,
+   "sha256": "56286355f74492f4c1d93c1a706a3a793f7eaefb135622c519fe13efebc922be"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18304328,
+   "sha256": "85138247bd6dc19b5b268e5fd0d42f48d6b9dd51cda51d59e4478d098e5fbad6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14935450,
+   "sha256": "42fbb240c22120c7f947e945344e82350ef315b4fce4cafc6ea12a4af92b6f6d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 217,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 217,
+  "ver": "2f7621ce",
+  "prefix": "de-c1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 22658,
+ "arVttSha256": "41697277d89536dfb75a54b25dd79e7525947f35f2e2db4bcea75f48252b1fa7",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep05",
+ "order": 5,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Der Vortrag",
+ "titleAr": "المحاضرة",
+ "durationSeconds": 1066.05,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25908950,
+   "sha256": "4fcad74de9326751a16d8add4bd9a83966b35d07e98a7c06c438d89f50145233"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18107523,
+   "sha256": "4cc2c9944111782aceead202ece6bc010b12a0147eb99f59b4e2036b6d520c50"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14774976,
+   "sha256": "a9f61202a1d3480f69591d7d7a27c9d180b7d380c415179a3aeadd22211ae0c9"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 220,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 220,
+  "ver": "032ee1e7",
+  "prefix": "de-c1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 22764,
+ "arVttSha256": "e204f93622534c5db7fc3af6e7114cc13523a692dce42c575961be902d5b9d32",
+ "arabicLatinLines": []
+}

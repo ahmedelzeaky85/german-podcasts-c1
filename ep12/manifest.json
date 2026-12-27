@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep12",
+ "order": 12,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Im Ausland",
+ "titleAr": "في الخارج",
+ "durationSeconds": 1015.42,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24325793,
+   "sha256": "b7b6fdd0faa1f348390c4b74e7855be57e615992e44b2ae6a20ab496344b83d3"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17149654,
+   "sha256": "cba071ce8bd8bebeb652eec13fe7b2e8a8f88d04e3275dc36c23f577d8880b22"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14037172,
+   "sha256": "bc424a77a97768bbc70e1852f54fe0a39c0f98879a3aead598a07530474cf9b7"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 199,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 199,
+  "ver": "4b5a222a",
+  "prefix": "de-c1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 21517,
+ "arVttSha256": "ee88cde953a39e9e59956a903c2443c4381152437fa18cfcc5d17909d3b5b2a2",
+ "arabicLatinLines": []
+}

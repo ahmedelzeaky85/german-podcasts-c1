@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep20",
+ "order": 20,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Helfen Sie mir",
+ "titleAr": "ساعدوني",
+ "durationSeconds": 949.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24830044,
+   "sha256": "c411499d847b2871be6b2019102f4acb5f01fe246038f7c4a2121c38f33476b9"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17202620,
+   "sha256": "519a6fa62a1e6a3391fa8ae057468b5ec43389c943c2da15ffdf9b328f20e198"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13891941,
+   "sha256": "c644da1b0e5cfb5e5eeae62c716407c17b201de7c38fffceb43f655bedc01744"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 233,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 233,
+  "ver": "1ba15b65",
+  "prefix": "de-c1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 22059,
+ "arVttSha256": "a1e5f1844b1469847c5d3c787a30883e0111a5e1ba9a8d8dcf39a9b0d9a94a24",
+ "arabicLatinLines": []
+}

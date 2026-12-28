@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep15",
+ "order": 15,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Kündigung",
+ "titleAr": "الإقالة",
+ "durationSeconds": 1036.83,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24984562,
+   "sha256": "c3af462cd4c742b271399311ecc4918731b22040ec093717157632d2ca9929f6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17547897,
+   "sha256": "f3c489bc725c36d362fb0dd1ef25ad1ae6ce1fb055e253a739a8932d4f598749"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14346353,
+   "sha256": "084db015aa9bcd5dbd130e03f8bc0e8696a322be4091ca319a2b84dbc9350e6f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "e815b0d9",
+  "prefix": "de-c1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 20912,
+ "arVttSha256": "c6ec88eafd21cc767f988101edaa9847b09bab1a0c0a116fb98206bb70d9ea60",
+ "arabicLatinLines": []
+}

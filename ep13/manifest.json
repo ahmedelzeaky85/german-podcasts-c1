@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep13",
+ "order": 13,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Rückkehr",
+ "titleAr": "العودة",
+ "durationSeconds": 1010.44,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24535534,
+   "sha256": "30f85968a76167e8ab7656726fb6ae305d540316e21b3fc6ab727f9f150bb853"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17216925,
+   "sha256": "fd21c6565f7efdcce21dc9fa1f9d9776fabbcdc7b0f7e9e1d889b9692c8a7814"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14030967,
+   "sha256": "e1c85d4bf5a47366b9b2ef01b2af7a3468a5b4f4db587dcf0fc22931893bc7d7"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "4bbc12b2",
+  "prefix": "de-c1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 20801,
+ "arVttSha256": "5b753962916b54da6e47db2f28b358f123dbe13a12299c9b840b20f577920f83",
+ "arabicLatinLines": []
+}

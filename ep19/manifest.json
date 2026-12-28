@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep19",
+ "order": 19,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Rückschau",
+ "titleAr": "المراجعة",
+ "durationSeconds": 1001.7,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24081855,
+   "sha256": "da04ec8c3e096898a9edd45f9194e691b0789a05bc27fc9f9256313d7e024070"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16928470,
+   "sha256": "a9d03a77379fff089dc2b5a0479a6580f26566fe52c2b50707a7c54306b7bb08"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13814347,
+   "sha256": "107c7c13dca0e4dc297db0e29d77b6a41144cae69f30e65ec875cdb548c35f50"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "5cbcfb82",
+  "prefix": "de-c1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 20515,
+ "arVttSha256": "343949bac1041cebff2126e127935d712ee66beb9576533913d49248613e9641",
+ "arabicLatinLines": []
+}

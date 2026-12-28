@@ -1,0 +1,1592 @@
+{
+ "id": "de-c1-ep14",
+ "kind": "podcast",
+ "level": "C1",
+ "order": 14,
+ "titleEn": "Die Bewertung",
+ "titleAr": "التقييم",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 996.17,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/720.mp4",
+   "bytes": 24026953,
+   "producerVerified": false,
+   "sha256": "28f5257446fcdbdbb56d5156d0d38a7acd670f44481f2f51d3eb8167ef7c09e6"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/480.mp4",
+   "bytes": 16862200,
+   "producerVerified": false,
+   "sha256": "ca6a1d367b84ca68cc10ee335583e95c00b9da9df01968ca9e6dd51b3cfe8234"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/240.mp4",
+   "bytes": 13776266,
+   "producerVerified": false,
+   "sha256": "c14783ce0c0121f9a940f9bb8d7e9afee680c3faf9127463556247d86a0ebf3a"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/ep14.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.84
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C1, Folge vierzehn.",
+   "ar": "هذا المستوى المتقدم الأول، الحلقة الرابعة عشرة.",
+   "start": 7.19,
+   "end": 10.83
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna wird zum ersten Mal bewertet. Von oben, von unten und von der Seite.",
+   "ar": "تُقيَّم آنا لأول مرة. من الأعلى، ومن الأسفل، ومن الجانب.",
+   "start": 11.18,
+   "end": 18.3
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Die Bewertung ist besser, als sie erwartet hat. Und genau das macht ihr Angst.",
+   "ar": "التقييم أفضل مما توقعت. وهذا بالضبط ما يخيفها.",
+   "start": 18.65,
+   "end": 24.29
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Denn wer gut bewertet wird, muss beweisen, dass es stimmt.",
+   "ar": "لأن من يُقيَّم جيداً عليه أن يثبت أن التقييم صحيح.",
+   "start": 24.64,
+   "end": 28.76
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Bewertung».",
+   "ar": "القصة عنوانها «التقييم».",
+   "start": 29.11,
+   "end": 31.91
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Es geht um eine Zahl von eins bis fünf, um einen Satz, den sie nicht glauben kann, und um eine Frage, die sie zum ersten Mal stellt.",
+   "ar": "الأمر يتعلق برقم من واحد إلى خمسة، وبجملة لا تستطيع تصديقها، وبسؤال تطرحه لأول مرة.",
+   "start": 32.26,
+   "end": 41.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 42.29,
+   "end": 47.69
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 48.04,
+   "end": 54.36
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 54.71,
+   "end": 60.35
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 61.35,
+   "end": 64.19
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Und wie ist die Bewertung ausgefallen?",
+   "ar": "وكيف جاء التقييم؟",
+   "start": 64.54,
+   "end": 67.38
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Vier Komma sechs von fünf. Und ich habe mit vier gerechnet.",
+   "ar": "أربعة فاصلة ستة من خمسة. وكنت قد توقعت أربعة.",
+   "start": 67.73,
+   "end": 72.21
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Das ist sehr gut.",
+   "ar": "هذا جيد جداً.",
+   "start": 72.56,
+   "end": 74.68
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Das ist zu gut.",
+   "ar": "هذا جيد أكثر من اللازم.",
+   "start": 75.03,
+   "end": 77.11
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Warum zu gut?",
+   "ar": "ولماذا أكثر من اللازم؟",
+   "start": 77.46,
+   "end": 79.42
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Weil ich weiß, was ich im Herbst falsch gemacht habe. Und vier Komma sechs klingt, als hätte ich es nicht gemacht.",
+   "ar": "لأنني أعرف ما أخطأت فيه في الخريف. و«أربعة فاصلة ستة» تبدو كأنني لم أخطئ.",
+   "start": 79.77,
+   "end": 86.17
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Was hast du falsch gemacht?",
+   "ar": "وماذا أخطأتِ فيه؟",
+   "start": 86.52,
+   "end": 88.6
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Leute zu spät eingearbeitet. Und ich habe eine Deadline gerettet, indem ich jemanden übersprungen habe.",
+   "ar": "أدخلت شخصين للعمل متأخراً. وأنقذت موعداً بتجاوز أحدهم.",
+   "start": 88.95,
+   "end": 97.19
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Das sind zwei.",
+   "ar": "هذان خطآن.",
+   "start": 97.54,
+   "end": 99.3
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Und das dritte: Ich habe drei Wochen gebraucht, um eine Entscheidung zu treffen.",
+   "ar": "والثالث: احتجت ثلاثة أسابيع لاتخاذ قرار.",
+   "start": 99.65,
+   "end": 105.65
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Und das steht nicht in der Bewertung?",
+   "ar": "وهذا غير مذكور في التقييم؟",
+   "start": 106.0,
+   "end": 108.6
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Es steht in einem Absatz, den niemand liest. Der Absatz heißt «Entwicklungsfelder».",
+   "ar": "مذكور في فقرة لا يقرأها أحد. الفقرة اسمها «مجالات التطوير».",
+   "start": 108.95,
+   "end": 115.07
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Und die Zahl?",
+   "ar": "وماذا عن الرقم؟",
+   "start": 115.42,
+   "end": 116.86
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Die Zahl ist die Zahl. Sie wird gelesen. Der Absatz wird nicht gelesen.",
+   "ar": "الرقم هو الرقم. يُقرأ. أما الفقرة فلا تُقرأ.",
+   "start": 117.21,
+   "end": 122.77
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Also ist die Zahl das Problem.",
+   "ar": "إذاً الرقم هو المشكلة.",
+   "start": 123.12,
+   "end": 125.52
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Zahl ist nicht das Problem. Die Zahl ist der Grund, warum ich sie nicht mehr ändern kann.",
+   "ar": "الرقم ليس المشكلة. الرقم هو السبب في أنني لا أستطيع تغييره بعد الآن.",
+   "start": 125.87,
+   "end": 131.99
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Hättest du lieber eine schlechtere Zahl?",
+   "ar": "هل كنت تفضلين رقماً أدنى؟",
+   "start": 132.34,
+   "end": 134.98
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich hätte lieber eine ehrliche Zahl. Und ehrlich wäre vier Komma zwei gewesen.",
+   "ar": "كنت أفضل رقماً صادقاً. والصادق كان سيكون أربعة فاصلة اثنين.",
+   "start": 135.33,
+   "end": 141.13
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Woher weißt du das?",
+   "ar": "وكيف تعرفين ذلك؟",
+   "start": 141.48,
+   "end": 143.04
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Weil ich meine eigenen Fehler kenne, und weil ich in diesem Jahr gelernt habe, sie zu zählen.",
+   "ar": "لأنني أعرف أخطائي، ولأنني تعلمت هذا العام أن أحصيها.",
+   "start": 143.39,
+   "end": 149.35
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Und was machst du jetzt?",
+   "ar": "وماذا ستفعلين الآن؟",
+   "start": 149.7,
+   "end": 151.38
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich frage nach. Zum ersten Mal in meinem Berufsleben frage ich nach einer guten Bewertung.",
+   "ar": "سأسأل عن التفاصيل. لأول مرة في حياتي المهنية أسأل عن تقييم جيد.",
+   "start": 151.73,
+   "end": 158.89
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 159.24,
+   "end": 160.36
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Weil ich wissen will, was ich im Frühjahr nicht mehr weiß. Und weil eine Zahl ohne Begründung nur ein Gefühl ist.",
+   "ar": "لأنني أريد أن أعرف ما لن أعرفه في الربيع. ولأن رقماً بلا تعليل مجرد شعور.",
+   "start": 160.71,
+   "end": 168.59
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Sag den Satz für heute.",
+   "ar": "قولي جملة اليوم.",
+   "start": 168.94,
+   "end": 171.26
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ein gutes Zeugnis ohne Begründung ist ein Geschenk. Und Geschenke sagen nichts über das nächste Jahr.",
+   "ar": "الشهادة الجيدة بلا تعليل هدية. والهدايا لا تقول شيئاً عن العام القادم.",
+   "start": 172.26,
+   "end": 179.42
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 179.77,
+   "end": 184.37
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Anna bekommt vier Komma sechs von fünf und hat mit vier gerechnet.",
+   "ar": "تحصل آنا على أربعة فاصلة ستة من خمسة وكانت تتوقع أربعة.",
+   "start": 184.72,
+   "end": 190.48
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ihre Fehler stehen im Absatz «Entwicklungsfelder», den niemand liest.",
+   "ar": "أخطاؤها مذكورة في فقرة «مجالات التطوير» التي لا يقرأها أحد.",
+   "start": 190.83,
+   "end": 196.03
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Sie sagt: «Ehrlich wäre vier Komma zwei gewesen.»",
+   "ar": "تقول: «الصادق كان سيكون أربعة فاصلة اثنين.»",
+   "start": 196.38,
+   "end": 200.74
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Zum ersten Mal fragt sie nach einer guten Bewertung.",
+   "ar": "لأول مرة تسأل عن تقييم جيد.",
+   "start": 201.09,
+   "end": 204.69
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Eine Zahl ohne Begründung ist nur ein Gefühl.",
+   "ar": "الرقم بلا تعليل مجرد شعور.",
+   "start": 205.04,
+   "end": 208.64
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«Die Bewertung» ist das Urteil über die Arbeit eines Jahres.",
+   "ar": "«Die Bewertung» هو الحكم على عمل عام كامل.",
+   "start": 208.99,
+   "end": 213.83
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Entwicklungsfelder» ist ein Wort für Fehler, das freundlicher klingt.",
+   "ar": "«Entwicklungsfelder» كلمة تعني الأخطاء لكنها تبدو ألطف.",
+   "start": 214.18,
+   "end": 219.3
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "«Einarbeiten» heißt: jemanden in eine neue Aufgabe bringen.",
+   "ar": "«Einarbeiten» تعني: إدخال شخص في مهمة جديدة.",
+   "start": 219.65,
+   "end": 224.97
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ein gutes Zeugnis ohne Begründung ist ein Geschenk.",
+   "ar": "الشهادة الجيدة بلا تعليل هدية.",
+   "start": 225.97,
+   "end": 230.17
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und dann hast du nachgefragt.",
+   "ar": "ثم سألتِ عن التفاصيل.",
+   "start": 230.52,
+   "end": 233.08
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Am Montag, dreißig Minuten, mit dem, der die Zahl geschrieben hat.",
+   "ar": "يوم الاثنين، ثلاثون دقيقة، مع من كتب الرقم.",
+   "start": 233.43,
+   "end": 239.31
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Wie hast du angefangen?",
+   "ar": "وكيف بدأتِ؟",
+   "start": 239.66,
+   "end": 241.66
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Mit dem Satz: «Ich freue mich über die Zahl, und ich glaube sie nicht ganz.»",
+   "ar": "بالجملة: «أفرح بالرقم، ولا أصدقه تماماً.»",
+   "start": 242.01,
+   "end": 247.65
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وماذا قال؟",
+   "start": 248.0,
+   "end": 249.24
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Er hat gelacht und gesagt: «Das hat noch niemand zu mir gesagt.»",
+   "ar": "ضحك وقال: «لم يقل لي أحد ذلك من قبل.»",
+   "start": 249.59,
+   "end": 254.63
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 254.98,
+   "end": 256.38
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Dann habe ich meine drei Fehler aufgezählt. Ohne Entschuldigung, mit Datum.",
+   "ar": "ثم عددت أخطائي الثلاثة. بلا اعتذار، ومع التواريخ.",
+   "start": 256.73,
+   "end": 262.93
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Und er hat zugehört.",
+   "ar": "واستمع.",
+   "start": 263.28,
+   "end": 265.32
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Er hat zugehört und dann gesagt: «Die drei kenne ich. Zwei davon stehen im Absatz.»",
+   "ar": "استمع ثم قال: «أعرف الثلاثة. اثنان منها في الفقرة.»",
+   "start": 265.67,
+   "end": 271.91
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Also war die Bewertung nicht falsch.",
+   "ar": "إذاً لم يكن التقييم خاطئاً.",
+   "start": 272.26,
+   "end": 274.5
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Die Bewertung war nicht falsch. Sie war nur nicht vollständig. Und das ist etwas anderes.",
+   "ar": "لم يكن التقييم خاطئاً. كان فقط غير كامل. وهذا شيء آخر.",
+   "start": 274.85,
+   "end": 281.29
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Was fehlte?",
+   "ar": "وماذا كان ناقصاً؟",
+   "start": 281.64,
+   "end": 283.04
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Es fehlte der dritte Fehler. Der, der am meisten gekostet hat.",
+   "ar": "كان الخطأ الثالث ناقصاً. الذي كلف أكثر من غيره.",
+   "start": 283.39,
+   "end": 288.47
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und warum fehlte er?",
+   "ar": "ولماذا كان ناقصاً؟",
+   "start": 288.82,
+   "end": 290.82
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Weil er niemandem aufgefallen ist. Ich habe ihn selbst gemeldet, im Oktober, und danach war er weg.",
+   "ar": "لأن أحداً لم يلاحظه. أنا أبلغت عنه بنفسي في أكتوبر، وبعدها اختفى.",
+   "start": 291.17,
+   "end": 297.97
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Dann hat er dir geholfen.",
+   "ar": "إذاً ساعدك.",
+   "start": 298.32,
+   "end": 300.32
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Er hat mir geholfen, und es war ein Fehler. Ich habe einen Fehler gemeldet und dafür eine bessere Zahl bekommen.",
+   "ar": "ساعدني، وكان ذلك خطأً. أبلغت عن خطأ وحصلت بسببه على رقم أفضل.",
+   "start": 300.67,
+   "end": 308.23
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Das ist das System, nicht du.",
+   "ar": "هذا النظام، لا أنتِ.",
+   "start": 308.58,
+   "end": 311.26
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Das ist das System, und ich bin ein Teil davon. Deshalb frage ich nach.",
+   "ar": "هذا هو النظام، وأنا جزء منه. لهذا أسأل عن التفاصيل.",
+   "start": 311.61,
+   "end": 316.89
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Und was hat er gesagt?",
+   "ar": "وماذا قال؟",
+   "start": 317.24,
+   "end": 319.64
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Dann schreiben wir es auf.» Und wir haben es aufgeschrieben.",
+   "ar": "قال: «إذاً لنكتبه.» وكتبناه.",
+   "start": 320.64,
+   "end": 325.72
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 326.07,
+   "end": 330.51
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Anna sagt: «Ich freue mich über die Zahl, und ich glaube sie nicht ganz.»",
+   "ar": "تقول آنا: «أفرح بالرقم، ولا أصدقه تماماً.»",
+   "start": 330.86,
+   "end": 336.3
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Sie zählt ihre drei Fehler auf, ohne Entschuldigung, mit Datum.",
+   "ar": "تعدّ أخطاءها الثلاثة، بلا اعتذار، ومع التواريخ.",
+   "start": 336.65,
+   "end": 342.73
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Zwei Fehler stehen im Absatz, der dritte fehlt.",
+   "ar": "خطآن في الفقرة، والثالث غائب.",
+   "start": 343.08,
+   "end": 347.08
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Den dritten hat sie selbst gemeldet, und danach war er weg.",
+   "ar": "الثالث أبلغت عنه بنفسها، وبعدها اختفى.",
+   "start": 347.43,
+   "end": 351.95
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Sie sagen: «Dann schreiben wir es auf.»",
+   "ar": "يقولان: «إذاً لنكتبه.»",
+   "start": 352.3,
+   "end": 355.06
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "«Nachfragen» heißt: nach einer Antwort noch eine zweite verlangen.",
+   "ar": "«Nachfragen» تعني: طلب جواب ثانٍ بعد الأول.",
+   "start": 355.41,
+   "end": 360.57
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "«Auffallen» heißt: von jemandem bemerkt werden.",
+   "ar": "«Auffallen» تعني: أن يلاحظه أحد.",
+   "start": 360.92,
+   "end": 364.68
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "«Melden» heißt: eine Information offiziell weitergeben.",
+   "ar": "«Melden» تعني: تمرير معلومة بشكل رسمي.",
+   "start": 365.03,
+   "end": 369.95
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Die Bewertung war nicht falsch. Sie war nur nicht vollständig.",
+   "ar": "لم يكن التقييم خاطئاً. كان فقط غير كامل.",
+   "start": 370.95,
+   "end": 375.47
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Und dann kam die Bewertung von unten.",
+   "ar": "ثم جاء التقييم من الأسفل.",
+   "start": 375.82,
+   "end": 378.82
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Die Teamumfrage. Acht Leute, anonym, sechs Fragen.",
+   "ar": "استبيان الفريق. ثمانية أشخاص، بلا أسماء، ستة أسئلة.",
+   "start": 379.17,
+   "end": 384.49
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا كانت النتيجة؟",
+   "start": 384.84,
+   "end": 385.76
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Sechs von acht sagen, sie würden mich weiterempfehlen. Und zwei haben etwas geschrieben, das mich länger beschäftigt hat als die ganze Zahl.",
+   "ar": "ستة من ثمانية يقولون إنهم سينصحون بي. واثنان كتبا شيئاً شغلني أكثر من الرقم كله.",
+   "start": 386.11,
+   "end": 395.03
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "وماذا؟",
+   "start": 395.38,
+   "end": 396.7
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Einer schreibt: «Sie entscheidet schnell und erklärt langsam.»",
+   "ar": "كتب أحدهم: «تقرر بسرعة وتشرح ببطء.»",
+   "start": 397.05,
+   "end": 402.01
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Satz.",
+   "ar": "هذه جملة جيدة.",
+   "start": 402.36,
+   "end": 404.52
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Es ist der beste Satz, den ich in diesem Jahr gelesen habe. Und er ist eine Kritik.",
+   "ar": "إنها أفضل جملة قرأتها هذا العام. وهي نقد.",
+   "start": 404.87,
+   "end": 410.71
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Und der zweite?",
+   "ar": "والثاني؟",
+   "start": 411.06,
+   "end": 412.78
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Der zweite schreibt: «Ich weiß nie, ob ich gut bin, bis es zu spät ist.»",
+   "ar": "كتب الثاني: «لا أعرف أبداً إن كنت جيداً حتى يكون الوقت قد فات.»",
+   "start": 413.13,
+   "end": 418.61
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Das ist härter.",
+   "ar": "هذا أقسى.",
+   "start": 418.96,
+   "end": 420.68
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Das ist die Wahrheit. Ich habe nie Rückmeldung gegeben, weil ich nie welche bekommen habe.",
+   "ar": "هذه هي الحقيقة. لم أقدم أي تغذية راجعة لأنني لم أحصل على أي منها.",
+   "start": 421.03,
+   "end": 427.07
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "وماذا الآن؟",
+   "start": 427.42,
+   "end": 428.86
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Jetzt gebe ich welche. Jeden Freitag, drei Sätze pro Person. Es dauert vierzig Minuten.",
+   "ar": "الآن أقدمها. كل جمعة، ثلاث جمل لكل شخص. يستغرق أربعين دقيقة.",
+   "start": 429.21,
+   "end": 436.73
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Vierzig Minuten pro Woche.",
+   "ar": "أربعون دقيقة في الأسبوع.",
+   "start": 437.08,
+   "end": 439.68
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten, und im Januar hat niemand mehr geschrieben «bis es zu spät ist».",
+   "ar": "أربعون دقيقة، وفي يناير لم يكتب أحد بعدها «حتى يكون الوقت قد فات».",
+   "start": 440.03,
+   "end": 446.47
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Sag den Satz für heute.",
+   "ar": "قولي جملة اليوم.",
+   "start": 446.82,
+   "end": 449.38
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Wer keine Rückmeldung gibt, bekommt später eine. Und die ist dann keine Rückmeldung mehr, sondern ein Urteil.",
+   "ar": "من لا يقدم تغذية راجعة يحصل عليها لاحقاً. وحينها لا تكون تغذية راجعة، بل حكماً.",
+   "start": 450.38,
+   "end": 458.26
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 458.61,
+   "end": 462.93
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Sechs von acht empfehlen Anna weiter.",
+   "ar": "ستة من ثمانية ينصحون بآنا.",
+   "start": 463.28,
+   "end": 466.44
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Einer schreibt: «Sie entscheidet schnell und erklärt langsam.»",
+   "ar": "كتب أحدهم: «تقرر بسرعة وتشرح ببطء.»",
+   "start": 466.79,
+   "end": 471.95
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ein anderer schreibt: «Ich weiß nie, ob ich gut bin, bis es zu spät ist.»",
+   "ar": "كتب آخر: «لا أعرف أبداً إن كنت جيداً حتى يكون الوقت قد فات.»",
+   "start": 472.3,
+   "end": 477.74
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Seitdem gibt sie jeden Freitag drei Sätze Rückmeldung pro Person.",
+   "ar": "منذ ذلك الحين تقدم كل جمعة ثلاث جمل تغذية راجعة لكل شخص.",
+   "start": 478.09,
+   "end": 483.05
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Es dauert vierzig Minuten pro Woche.",
+   "ar": "يستغرق أربعين دقيقة في الأسبوع.",
+   "start": 483.4,
+   "end": 486.8
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "«Weiterempfehlen» heißt: sagen, dass andere mit jemandem arbeiten sollen.",
+   "ar": "«Weiterempfehlen» تعني: النصح بأن يعمل آخرون مع شخص.",
+   "start": 487.15,
+   "end": 492.91
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "«Die Rückmeldung» ist die Antwort darauf, wie etwas war.",
+   "ar": "«Die Rückmeldung» هي الرد على كيف كان الأمر.",
+   "start": 493.26,
+   "end": 497.66
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "«Anonym» heißt: ohne Namen.",
+   "ar": "«Anonym» تعني: بلا أسماء.",
+   "start": 498.01,
+   "end": 500.85
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Wer keine Rückmeldung gibt, bekommt später eine.",
+   "ar": "من لا يقدم تغذية راجعة يحصل عليها لاحقاً.",
+   "start": 501.85,
+   "end": 505.53
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 505.88,
+   "end": 510.8
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Welche Zahl hat Anna bekommen?",
+   "ar": "وأي رقم حصلت عليه آنا؟",
+   "start": 511.15,
+   "end": 513.71
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Vier Komma sechs von fünf.",
+   "ar": "أربعة فاصلة ستة من خمسة.",
+   "start": 514.06,
+   "end": 516.94
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Wie viele Fehler hat sie aufgezählt?",
+   "ar": "وكم خطأً عددت؟",
+   "start": 517.29,
+   "end": 520.17
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Drei, mit Datum.",
+   "ar": "ثلاثة، مع التواريخ.",
+   "start": 520.52,
+   "end": 523.0
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Wie viele Leute empfehlen sie weiter?",
+   "ar": "وكم شخصاً ينصحون بها؟",
+   "start": 523.35,
+   "end": 526.35
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Sechs von acht.",
+   "ar": "ستة من ثمانية.",
+   "start": 526.7,
+   "end": 529.06
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 529.41,
+   "end": 532.25
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Welche Zahl hat Anna bekommen?",
+   "ar": "وأي رقم حصلت عليه آنا؟",
+   "start": 532.6,
+   "end": 535.28
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Vier Komma sechs von fünf.",
+   "ar": "أربعة فاصلة ستة من خمسة.",
+   "start": 535.63,
+   "end": 538.03
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Wie viele Fehler hat sie aufgezählt?",
+   "ar": "وكم خطأً عددت؟",
+   "start": 538.38,
+   "end": 541.18
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Drei, mit Datum.",
+   "ar": "ثلاثة، مع التواريخ.",
+   "start": 541.53,
+   "end": 543.89
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Wie viele Leute empfehlen sie weiter?",
+   "ar": "وكم شخصاً ينصحون بها؟",
+   "start": 544.24,
+   "end": 547.28
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Sechs von acht.",
+   "ar": "ستة من ثمانية.",
+   "start": 547.63,
+   "end": 549.63
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 549.98,
+   "end": 555.22
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Warum glaubt Anna die gute Zahl nicht? Ihre Runde.",
+   "ar": "لماذا لا تصدق آنا الرقم الجيد؟ دوركم.",
+   "start": 555.57,
+   "end": 560.13
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Weil ihre drei Fehler nicht darin stehen.",
+   "ar": "لأن أخطاءها الثلاثة ليست فيه.",
+   "start": 565.81,
+   "end": 569.01
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Was hat sie im Gespräch gesagt? Ihre Runde.",
+   "ar": "وماذا قالت في الحديث؟ دوركم.",
+   "start": 569.36,
+   "end": 573.04
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "«Ich freue mich über die Zahl, und ich glaube sie nicht ganz.»",
+   "ar": "«أفرح بالرقم، ولا أصدقه تماماً.»",
+   "start": 578.72,
+   "end": 583.12
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Was schreibt einer im Team? Ihre Runde.",
+   "ar": "وماذا كتب أحد أفراد الفريق؟ دوركم.",
+   "start": 583.47,
+   "end": 586.71
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "«Sie entscheidet schnell und erklärt langsam.»",
+   "ar": "«تقرر بسرعة وتشرح ببطء.»",
+   "start": 592.39,
+   "end": 596.07
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Was macht sie seitdem jede Woche? Ihre Runde.",
+   "ar": "وماذا تفعل كل أسبوع منذ ذلك الحين؟ دوركم.",
+   "start": 596.42,
+   "end": 600.38
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Drei Sätze Rückmeldung pro Person, jeden Freitag.",
+   "ar": "ثلاث جمل تغذية راجعة لكل شخص، كل جمعة.",
+   "start": 601.38,
+   "end": 605.5
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: die Reihenfolge der Angaben. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: ترتيب المعلومات في الجملة. استمعوا إلى الأمثلة.",
+   "start": 605.85,
+   "end": 611.25
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ich habe am Montag wegen der Bewertung mit ihm ruhig gesprochen.",
+   "ar": "تحدثت يوم الاثنين بسبب التقييم معه بهدوء.",
+   "start": 611.6,
+   "end": 616.36
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Die Reihenfolge ist: Zeit, Grund, Art, Ort.",
+   "ar": "الترتيب هو: الزمن، والسبب، والطريقة، والمكان.",
+   "start": 616.71,
+   "end": 621.99
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Zeit: am Montag. Grund: wegen der Bewertung. Art: ruhig. Person: mit ihm.",
+   "ar": "الزمن: يوم الاثنين. السبب: بسبب التقييم. الطريقة: بهدوء. الشخص: معه.",
+   "start": 622.34,
+   "end": 632.54
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Im Deutschen steht das Verb an zweiter Stelle, und die Angaben folgen dieser Ordnung.",
+   "ar": "في الألمانية يأتي الفعل في الموضع الثاني، وتتبع المعلومات هذا الترتيب.",
+   "start": 632.89,
+   "end": 639.01
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Wer eine Angabe betonen will, stellt sie nach vorn: Am Montag habe ich mit ihm gesprochen.",
+   "ar": "من يريد التشديد على معلومة يقدمها: يوم الاثنين تحدثت معه.",
+   "start": 639.36,
+   "end": 645.52
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Diese Ordnung ist keine Regel für die Prüfung. Sie ist eine Hilfe für den Leser.",
+   "ar": "هذا الترتيب ليس قاعدة للاختبار. إنه مساعدة للقارئ.",
+   "start": 645.87,
+   "end": 652.03
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Wenn ein Satz unklar klingt, liegt es oft an dieser Reihenfolge.",
+   "ar": "حين تبدو الجملة غير واضحة، فالسبب غالباً هذا الترتيب.",
+   "start": 652.38,
+   "end": 657.46
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe am Montag wegen der Bewertung ruhig mit ihm gesprochen.",
+   "ar": "ومرة أخرى: تحدثت يوم الاثنين بسبب التقييم معه بهدوء.",
+   "start": 658.46,
+   "end": 664.54
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 664.89,
+   "end": 669.29
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Ich freue mich über die Zahl, und ich glaube sie nicht ganz.",
+   "ar": "أفرح بالرقم، ولا أصدقه تماماً.",
+   "start": 669.64,
+   "end": 674.12
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Ich habe drei Fehler gemacht, und ich kenne sie.",
+   "ar": "أخطأت ثلاثة أخطاء، وأنا أعرفها.",
+   "start": 674.47,
+   "end": 678.23
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Ehrlich wäre vier Komma zwei gewesen.",
+   "ar": "الصادق كان سيكون أربعة فاصلة اثنين.",
+   "start": 678.58,
+   "end": 681.74
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Sie entscheidet schnell und erklärt langsam.",
+   "ar": "تقرر بسرعة وتشرح ببطء.",
+   "start": 682.09,
+   "end": 685.65
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ich gebe jeden Freitag drei Sätze Rückmeldung.",
+   "ar": "أقدم كل جمعة ثلاث جمل تغذية راجعة.",
+   "start": 686.0,
+   "end": 689.6
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Das dauert vierzig Minuten.",
+   "ar": "يستغرق أربعين دقيقة.",
+   "start": 689.95,
+   "end": 692.55
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ich habe am Montag ruhig mit ihm gesprochen.",
+   "ar": "تحدثت يوم الاثنين معه بهدوء.",
+   "start": 692.9,
+   "end": 696.18
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ein gutes Zeugnis ohne Begründung ist ein Geschenk.",
+   "ar": "الشهادة الجيدة بلا تعليل هدية.",
+   "start": 697.18,
+   "end": 700.9
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für ein Bewertungsgespräch.",
+   "ar": "التمرين الأخير: ست جمل لحديث تقييم.",
+   "start": 701.25,
+   "end": 706.09
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Ich freue mich über die Bewertung und habe drei Fragen.",
+   "ar": "أفرح بالتقييم ولديّ ثلاثة أسئلة.",
+   "start": 706.44,
+   "end": 710.68
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Wo steht in der Bewertung, was ich falsch gemacht habe?",
+   "ar": "أين في التقييم ما أخطأت فيه؟",
+   "start": 711.03,
+   "end": 714.99
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ich möchte die Begründung schriftlich haben.",
+   "ar": "أريد التعليل مكتوباً.",
+   "start": 715.34,
+   "end": 718.14
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Ich habe im Herbst zwei Leute zu spät eingearbeitet.",
+   "ar": "أدخلت في الخريف شخصين للعمل متأخراً.",
+   "start": 718.49,
+   "end": 722.89
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich gebe seit Januar jede Woche Rückmeldung.",
+   "ar": "أقدم منذ يناير تغذية راجعة كل أسبوع.",
+   "start": 723.24,
+   "end": 726.76
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe am Freitag drei Sätze pro Person geschrieben.",
+   "ar": "كتبت يوم الجمعة ثلاث جمل لكل شخص.",
+   "start": 727.11,
+   "end": 731.15
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 731.5,
+   "end": 737.98
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich freue mich über die Bewertung.",
+   "ar": "الجملة الأولى: أفرح بالتقييم.",
+   "start": 738.33,
+   "end": 742.13
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich freue mich über die Bewertung. Ihre Runde.",
+   "ar": "ومرة أخرى: أفرح بالتقييم. دوركم.",
+   "start": 742.48,
+   "end": 748.0
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich glaube die Zahl nicht ganz.",
+   "ar": "الجملة الثانية: لا أصدق الرقم تماماً.",
+   "start": 753.68,
+   "end": 757.44
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich glaube die Zahl nicht ganz. Ihre Runde.",
+   "ar": "ومرة أخرى: لا أصدق الرقم تماماً. دوركم.",
+   "start": 757.79,
+   "end": 762.79
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe drei Fehler gemacht.",
+   "ar": "الجملة الثالثة: أخطأت ثلاثة أخطاء.",
+   "start": 768.47,
+   "end": 772.63
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe drei Fehler gemacht. Ihre Runde.",
+   "ar": "ومرة أخرى: أخطأت ثلاثة أخطاء. دوركم.",
+   "start": 772.98,
+   "end": 779.02
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich möchte die Begründung schriftlich.",
+   "ar": "الجملة الرابعة: أريد التعليل مكتوباً.",
+   "start": 784.7,
+   "end": 788.5
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich möchte die Begründung schriftlich. Ihre Runde.",
+   "ar": "ومرة أخرى: أريد التعليل مكتوباً. دوركم.",
+   "start": 788.85,
+   "end": 794.13
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Sie entscheidet schnell und erklärt langsam.",
+   "ar": "الجملة الخامسة: تقرر بسرعة وتشرح ببطء.",
+   "start": 799.81,
+   "end": 804.69
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie entscheidet schnell und erklärt langsam. Ihre Runde.",
+   "ar": "ومرة أخرى: تقرر بسرعة وتشرح ببطء. دوركم.",
+   "start": 805.04,
+   "end": 811.88
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich gebe jede Woche Rückmeldung.",
+   "ar": "الجملة السادسة: أقدم كل أسبوع تغذية راجعة.",
+   "start": 817.56,
+   "end": 821.8
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich gebe jede Woche Rückmeldung. Ihre Runde.",
+   "ar": "ومرة أخرى: أقدم كل أسبوع تغذية راجعة. دوركم.",
+   "start": 822.15,
+   "end": 827.47
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Drei Sätze pro Person, jeden Freitag.",
+   "ar": "الجملة السابعة: ثلاث جمل لكل شخص، كل جمعة.",
+   "start": 833.15,
+   "end": 838.63
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Drei Sätze pro Person, jeden Freitag. Ihre Runde.",
+   "ar": "ومرة أخرى: ثلاث جمل لكل شخص، كل جمعة. دوركم.",
+   "start": 838.98,
+   "end": 844.38
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe am Montag ruhig mit ihm gesprochen.",
+   "ar": "الجملة الثامنة: تحدثت يوم الاثنين معه بهدوء.",
+   "start": 850.06,
+   "end": 855.94
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe am Montag ruhig mit ihm gesprochen. Ihre Runde.",
+   "ar": "ومرة أخرى: تحدثت يوم الاثنين معه بهدوء. دوركم.",
+   "start": 856.29,
+   "end": 862.13
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ein gutes Zeugnis ohne Begründung ist ein Geschenk.",
+   "ar": "الجملة التاسعة: الشهادة الجيدة بلا تعليل هدية.",
+   "start": 867.81,
+   "end": 873.29
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein gutes Zeugnis ohne Begründung ist ein Geschenk. Ihre Runde.",
+   "ar": "ومرة أخرى: الشهادة الجيدة بلا تعليل هدية. دوركم.",
+   "start": 873.64,
+   "end": 880.04
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Rückmeldung ist keine Kritik, sie ist Information.",
+   "ar": "الجملة العاشرة: التغذية الراجعة ليست نقداً، إنها معلومة.",
+   "start": 885.72,
+   "end": 891.0
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Rückmeldung ist keine Kritik, sie ist Information. Ihre Runde.",
+   "ar": "ومرة أخرى: التغذية الراجعة ليست نقداً، إنها معلومة. دوركم.",
+   "start": 892.0,
+   "end": 898.48
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 904.16,
+   "end": 907.12
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Sätze mit Zeit, Grund, Art und Ort in dieser Reihenfolge.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث جمل فيها الزمن والسبب والطريقة والمكان بهذا الترتيب.",
+   "start": 907.47,
+   "end": 916.51
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze Rückmeldung an eine Person, die Sie gut kennen.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل تغذية راجعة لشخص تعرفونه جيداً.",
+   "start": 916.86,
+   "end": 923.42
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt zwei Fragen, die Sie in einem Bewertungsgespräch stellen würden.",
+   "ar": "المهمة الثالثة: اكتبوا سؤالين تطرحونهما في حديث تقييم.",
+   "start": 923.77,
+   "end": 930.25
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 930.6,
+   "end": 936.08
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 936.43,
+   "end": 941.11
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 941.46,
+   "end": 946.06
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge muss Anna zum ersten Mal jemanden entlassen, und sie sucht nach den richtigen Worten für einen Satz, den niemand hören will.",
+   "ar": "في الحلقة القادمة يجب على آنا أن تنهي عمل شخص لأول مرة، وتبحث عن الكلمات المناسبة لجملة لا يريد أحد سماعها.",
+   "start": 946.41,
+   "end": 955.57
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 955.92,
+   "end": 960.64
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 960.99,
+   "end": 967.07
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 967.42,
+   "end": 972.62
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الأول.",
+   "start": 972.97,
+   "end": 977.73
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 978.08,
+   "end": 982.44
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 982.79,
+   "end": 988.23
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 988.58,
+   "end": 992.46
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 992.81,
+   "end": 996.17
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "7d41dc48",
+  "prefix": "de-c1-ep14"
+ }
+}

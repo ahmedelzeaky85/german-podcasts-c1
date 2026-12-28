@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep14",
+ "order": 14,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Bewertung",
+ "titleAr": "التقييم",
+ "durationSeconds": 996.17,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24026953,
+   "sha256": "28f5257446fcdbdbb56d5156d0d38a7acd670f44481f2f51d3eb8167ef7c09e6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16862200,
+   "sha256": "ca6a1d367b84ca68cc10ee335583e95c00b9da9df01968ca9e6dd51b3cfe8234"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13776266,
+   "sha256": "c14783ce0c0121f9a940f9bb8d7e9afee680c3faf9127463556247d86a0ebf3a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 192,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "7d41dc48",
+  "prefix": "de-c1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 20274,
+ "arVttSha256": "2fa48a75623ce9cd554140810f1e3c13c0a4abb1935b8d490e692df0e17e1012",
+ "arabicLatinLines": []
+}

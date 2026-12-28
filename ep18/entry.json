@@ -1,0 +1,1554 @@
+{
+ "id": "de-c1-ep18",
+ "kind": "podcast",
+ "level": "C1",
+ "order": 18,
+ "titleEn": "Die Beschwerde",
+ "titleAr": "الشكوى",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 970.43,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.68
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C1, Folge achtzehn.",
+   "ar": "هذا المستوى المتقدم الأول، الحلقة الثامنة عشرة.",
+   "start": 8.03,
+   "end": 11.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Eine Beschwerde kommt von außen, und sie ist unfreundlich geschrieben.",
+   "ar": "تصل شكوى من الخارج، وهي مكتوبة بطريقة غير ودودة.",
+   "start": 12.34,
+   "end": 17.3
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Anna will sie zuerst wegwerfen. Dann liest sie sie zweimal.",
+   "ar": "تريد آنا أن ترميها أولاً. ثم تقرؤها مرتين.",
+   "start": 17.65,
+   "end": 22.61
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Beschwerde».",
+   "ar": "القصة عنوانها «الشكوى».",
+   "start": 22.96,
+   "end": 25.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um vier Sätze, um einen Ton, der nichts mit dem Inhalt zu tun hat, und um eine Antwort, die drei Wochen zu spät kommt.",
+   "ar": "الأمر يتعلق بأربع جمل، وبنبرة لا علاقة لها بالمضمون، وبجواب يأتي بعد ثلاثة أسابيع.",
+   "start": 26.27,
+   "end": 35.47
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 35.82,
+   "end": 40.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 41.29,
+   "end": 47.89
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.24,
+   "end": 54.6
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.6,
+   "end": 58.24
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und sie war unverschämt?",
+   "ar": "وهل كانت وقحة؟",
+   "start": 58.59,
+   "end": 60.59
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Sie war kurz und kalt. Vier Sätze, kein Gruß, und ein Satz am Ende, der sitzt.",
+   "ar": "كانت قصيرة وباردة. أربع جمل، بلا تحية، وجملة في النهاية تبقى في النفس.",
+   "start": 60.94,
+   "end": 68.22
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Was stand drin?",
+   "ar": "وماذا فيها؟",
+   "start": 68.57,
+   "end": 70.09
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "«Ihr Programm hat uns vier Wochen gekostet. Zwei Leute haben es abgebrochen. Und niemand hat sich gemeldet.»",
+   "ar": "«برنامجكم كلفنا أربعة أسابيع. وشخصان انقطعا عنه. ولم يتصل بنا أحد.»",
+   "start": 70.44,
+   "end": 78.2
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und der Satz am Ende?",
+   "ar": "والجملة الأخيرة؟",
+   "start": 78.55,
+   "end": 80.59
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "«Wenn das Ihre Art von Zusammenarbeit ist, dann danke.»",
+   "ar": "«إن كانت هذه طريقتكم في التعاون، فشكراً.»",
+   "start": 80.94,
+   "end": 85.22
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Das ist hart.",
+   "ar": "هذا قاسٍ.",
+   "start": 85.57,
+   "end": 86.97
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Das ist hart, und mein erster Gedanke war: das stimmt nicht. Und mein zweiter war: das stimmt teilweise.",
+   "ar": "هذا قاسٍ، وكانت فكرتي الأولى: هذا غير صحيح. والثانية: هذا صحيح جزئياً.",
+   "start": 87.32,
+   "end": 94.24
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Was stimmt daran?",
+   "ar": "وما الصحيح فيه؟",
+   "start": 94.59,
+   "end": 96.23
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Es stimmt, dass zwei Leute abgebrochen sind. Es stimmt, dass wir uns nicht gemeldet haben.",
+   "ar": "الصحيح أن شخصين انقطعا. والصحيح أننا لم نتصل.",
+   "start": 96.58,
+   "end": 102.74
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und was stimmt nicht?",
+   "ar": "وما غير الصحيح؟",
+   "start": 103.09,
+   "end": 104.85
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Vier Wochen stimmt nicht. Es waren elf Tage. Und wir haben uns gemeldet, nur per Formular.",
+   "ar": "أربعة أسابيع غير صحيح. كانت أحد عشر يوماً. وقد تواصلنا، لكن عبر استمارة.",
+   "start": 105.2,
+   "end": 112.52
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Also ist die Beschwerde sachlich falsch und im Kern richtig.",
+   "ar": "إذاً الشكوى خاطئة في التفاصيل وصحيحة في الجوهر.",
+   "start": 112.87,
+   "end": 117.15
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Sie ist falsch in den Zahlen und richtig in der Sache. Und der Ton macht, dass ich sie wegwerfen will.",
+   "ar": "إنها خاطئة في الأرقام وصحيحة في الموضوع. والنبرة تجعلني أريد رميها.",
+   "start": 117.5,
+   "end": 125.14
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Also wirf sie nicht weg.",
+   "ar": "إذاً لا ترميها.",
+   "start": 125.49,
+   "end": 127.37
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Ich habe sie zweimal gelesen und dann an die Wand gelegt. Eine Woche.",
+   "ar": "قرأتها مرتين ثم علقتها على الحائط. أسبوعاً.",
+   "start": 127.72,
+   "end": 133.68
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Warum eine Woche?",
+   "ar": "ولماذا أسبوعاً؟",
+   "start": 134.03,
+   "end": 136.11
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Weil ich in der ersten Stunde nur den Ton gehört hätte. Nach einer Woche höre ich den Inhalt.",
+   "ar": "لأنني في الساعة الأولى كنت سأسمع النبرة فقط. وبعد أسبوع أسمع المضمون.",
+   "start": 136.46,
+   "end": 142.54
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und was ist der Inhalt?",
+   "ar": "وما المضمون؟",
+   "start": 142.89,
+   "end": 144.85
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Dass wir niemanden angerufen haben. Dass ein Formular kein Anruf ist. Und dass wir es wissen müssten, weil wir es selbst so erlebt haben.",
+   "ar": "أننا لم نتصل بأحد. وأن الاستمارة ليست مكالمة. وأنه كان يجب أن نعرف ذلك، لأننا مررنا به أنفسنا.",
+   "start": 145.2,
+   "end": 154.12
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und was machst du jetzt?",
+   "ar": "وماذا ستفعلين الآن؟",
+   "start": 154.47,
+   "end": 156.31
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Ich rufe an. Und ich fange nicht mit «Ihre Mail war unhöflich» an.",
+   "ar": "سأتصل. ولن أبدأ بـ «رسالتك غير مهذبة».",
+   "start": 157.31,
+   "end": 162.63
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 162.98,
+   "end": 167.58
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Die Mail hat vier Sätze, keinen Gruß und einen Satz, der sitzt.",
+   "ar": "الرسالة أربع جمل، بلا تحية، وفيها جملة تبقى في النفس.",
+   "start": 167.93,
+   "end": 173.45
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Sie sagt: «Ihr Programm hat uns vier Wochen gekostet. Und niemand hat sich gemeldet.»",
+   "ar": "تقول: «برنامجكم كلفنا أربعة أسابيع. ولم يتصل بنا أحد.»",
+   "start": 173.8,
+   "end": 180.6
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Vier Wochen stimmt nicht, es waren elf Tage. Aber die zwei Abbrüche stimmen.",
+   "ar": "أربعة أسابيع غير صحيح، كانت أحد عشر يوماً. لكن الانقطاعين صحيحان.",
+   "start": 180.95,
+   "end": 186.51
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Anna hängt die Mail eine Woche an die Wand.",
+   "ar": "تعلق آنا الرسالة على الحائط أسبوعاً.",
+   "start": 186.86,
+   "end": 190.18
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Sie will mit dem Inhalt anfangen, nicht mit dem Ton.",
+   "ar": "تريد أن تبدأ بالمضمون، لا بالنبرة.",
+   "start": 190.53,
+   "end": 194.45
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "«Unverschämt» heißt: ohne Respekt, zu direkt.",
+   "ar": "«Unverschämt» تعني: بلا احترام، مباشر أكثر من اللازم.",
+   "start": 194.8,
+   "end": 198.84
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "«Der Ton» ist die Art, wie etwas gesagt wird.",
+   "ar": "«Der Ton» هو الطريقة التي يُقال بها الشيء.",
+   "start": 199.19,
+   "end": 203.03
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "«Der Inhalt» ist das, was gesagt wird.",
+   "ar": "«Der Inhalt» هو ما يُقال.",
+   "start": 203.38,
+   "end": 206.78
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Der Ton macht, dass man wegwerfen will. Der Inhalt bleibt.",
+   "ar": "النبرة تجعل المرء يريد الرمي. والمضمون يبقى.",
+   "start": 207.78,
+   "end": 212.38
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Und dann hast du angerufen.",
+   "ar": "ثم اتصلتِ.",
+   "start": 212.73,
+   "end": 214.97
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Am Montag, um neun. Ich habe drei Sätze vorbereitet und den Rest gelassen.",
+   "ar": "يوم الاثنين في التاسعة. أعدّت ثلاث جمل وتركت الباقي.",
+   "start": 215.32,
+   "end": 222.08
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Und die drei Sätze?",
+   "ar": "وما الجمل الثلاث؟",
+   "start": 222.43,
+   "end": 224.31
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Erstens: «Ich rufe wegen Ihrer Mail an.» Zweitens: «Sie haben in zwei Punkten recht.» Drittens: «Ich sage Ihnen, was wir ändern.»",
+   "ar": "أولاً: «أتصل بشأن رسالتك.» ثانياً: «أنت محق في نقطتين.» ثالثاً: «سأخبرك بما سنغيّره.»",
+   "start": 224.66,
+   "end": 234.5
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Kein Wort über den Ton.",
+   "ar": "ولا كلمة عن النبرة.",
+   "start": 234.85,
+   "end": 237.17
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Kein Wort über den Ton, in den ersten fünf Minuten. Und dann hat er selbst davon angefangen.",
+   "ar": "ولا كلمة عن النبرة في الدقائق الخمس الأولى. ثم بدأ هو الحديث عنها.",
+   "start": 237.52,
+   "end": 243.96
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Und was hat er gesagt?",
+   "ar": "وماذا قال؟",
+   "start": 244.31,
+   "end": 246.23
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Ich war wütend, als ich geschrieben habe. Es tut mir leid.»",
+   "ar": "قال: «كنت غاضباً حين كتبت. أعتذر.»",
+   "start": 246.58,
+   "end": 252.5
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 252.85,
+   "end": 254.09
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Sie hatten Grund, wütend zu sein. Die Form war Ihre, der Anlass war unserer.»",
+   "ar": "قلت: «كان لديك سبب للغضب. الشكل شكلُك، والمناسبة منّا.»",
+   "start": 254.44,
+   "end": 261.44
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Das ist ein sehr guter Satz.",
+   "ar": "هذه جملة جيدة جداً.",
+   "start": 261.79,
+   "end": 264.43
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Es ist der Satz, den ich in diesem Jahr am längsten geprobt habe.",
+   "ar": "إنها الجملة التي تدرّبت عليها أطول وقت هذا العام.",
+   "start": 264.78,
+   "end": 269.62
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 269.97,
+   "end": 271.21
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Weil er zwei Dinge gleichzeitig sagt: Ihre Wut war berechtigt, und ihr Ton war trotzdem ihre Entscheidung.",
+   "ar": "لأنها تقول أمرين معاً: غضبه كان محقاً، ونبرته مع ذلك كانت قراره.",
+   "start": 271.56,
+   "end": 279.84
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 280.19,
+   "end": 281.51
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Dann habe ich die drei Änderungen gesagt. Anruf statt Formular, ein Name statt einer Adresse, und eine Mail nach zwei Wochen.",
+   "ar": "ثم قلت التغييرات الثلاثة. مكالمة بدل الاستمارة، واسم بدل عنوان، ورسالة بعد أسبوعين.",
+   "start": 281.86,
+   "end": 291.06
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وماذا قال؟",
+   "start": 291.41,
+   "end": 292.53
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Das ist mehr, als ich erwartet habe.» Und dann hat er gefragt, ob wir das Programm weiterempfehlen.",
+   "ar": "قال: «هذا أكثر مما توقعت.» ثم سأل إن كنا ننصح بالبرنامج.",
+   "start": 292.88,
+   "end": 300.84
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Nach dieser Mail?",
+   "ar": "بعد تلك الرسالة؟",
+   "start": 301.19,
+   "end": 302.83
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Nach dieser Mail. Weil die Antwort zählt, nicht die Beschwerde.",
+   "ar": "بعد تلك الرسالة. لأن الجواب هو ما يهم، لا الشكوى.",
+   "start": 303.18,
+   "end": 308.02
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und hast du es geschafft, ruhig zu bleiben?",
+   "ar": "وهل نجحت في البقاء هادئة؟",
+   "start": 308.37,
+   "end": 311.25
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich habe einmal laut geatmet, in der siebten Minute. Das ist auf einer Telefonaufnahme nicht zu hören, aber ich weiß es.",
+   "ar": "تنفست بصوت عالٍ مرة واحدة، في الدقيقة السابعة. هذا لا يُسمع في تسجيل، لكنني أعرفه.",
+   "start": 312.25,
+   "end": 321.05
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 321.4,
+   "end": 325.64
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Anna ruft am Montag um neun an und beginnt mit drei Sätzen.",
+   "ar": "تتصل آنا يوم الاثنين في التاسعة وتبدأ بثلاث جمل.",
+   "start": 325.99,
+   "end": 331.63
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "«Sie haben in zwei Punkten recht.» Und: «Ich sage Ihnen, was wir ändern.»",
+   "ar": "«أنت محق في نقطتين.» و«سأخبرك بما سنغيّره.»",
+   "start": 331.98,
+   "end": 337.7
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Er sagt: «Ich war wütend, als ich geschrieben habe. Es tut mir leid.»",
+   "ar": "يقول: «كنت غاضباً حين كتبت. أعتذر.»",
+   "start": 338.05,
+   "end": 343.33
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Sie sagt: «Die Form war Ihre, der Anlass war unserer.»",
+   "ar": "تقول: «الشكل شكلُك، والمناسبة منّا.»",
+   "start": 343.68,
+   "end": 348.76
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Drei Änderungen: Anruf statt Formular, ein Name statt einer Adresse, eine Mail nach zwei Wochen.",
+   "ar": "ثلاثة تغييرات: مكالمة بدل الاستمارة، واسم بدل عنوان، ورسالة بعد أسبوعين.",
+   "start": 349.11,
+   "end": 357.19
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "«Berechtigt» heißt: mit gutem Grund.",
+   "ar": "«Berechtigt» تعني: لسبب وجيه.",
+   "start": 357.54,
+   "end": 361.1
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "«Der Anlass» ist der Grund, der etwas auslöst.",
+   "ar": "«Der Anlass» هو السبب الذي يطلق شيئاً.",
+   "start": 361.45,
+   "end": 365.21
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "«Empfehlen» heißt: sagen, dass andere es auch tun sollen.",
+   "ar": "«Empfehlen» تعني: النصح بأن يفعل آخرون الشيء نفسه.",
+   "start": 365.56,
+   "end": 370.36
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Die Antwort zählt, nicht die Beschwerde.",
+   "ar": "الجواب هو ما يهم، لا الشكوى.",
+   "start": 371.36,
+   "end": 374.28
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und was ist daraus geworden?",
+   "ar": "وماذا نتج عن ذلك؟",
+   "start": 374.63,
+   "end": 376.71
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Aus dem Anruf? Ein Prozess. Wir rufen jetzt jede Woche alle an, die aufgehört haben.",
+   "ar": "من المكالمة؟ إجراء. نتصل الآن كل أسبوع بكل من توقف.",
+   "start": 377.06,
+   "end": 383.18
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Jede Woche?",
+   "ar": "كل أسبوع؟",
+   "start": 383.53,
+   "end": 384.97
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Jede Woche, elf Anrufe in drei Monaten. Und in sieben Fällen sind die Leute zurückgekommen.",
+   "ar": "كل أسبوع، إحدى عشرة مكالمة في ثلاثة أشهر. وفي سبع حالات عاد الناس.",
+   "start": 385.32,
+   "end": 392.36
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Das ist viel.",
+   "ar": "هذا كثير.",
+   "start": 392.71,
+   "end": 394.19
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das ist mehr als jede Marketingkampagne in diesem Jahr.",
+   "ar": "هذا أكثر من أي حملة تسويقية هذا العام.",
+   "start": 394.54,
+   "end": 398.38
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Und der Mann, der die Mail geschrieben hat?",
+   "ar": "وماذا عن الرجل الذي كتب الرسالة؟",
+   "start": 398.73,
+   "end": 401.93
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Er hat im Herbst einen neuen Kurs gebucht. Für zwei Leute. Und er hat geschrieben: «Diesmal mit Telefon.»",
+   "ar": "حجز دورة جديدة في الخريف. لشخصين. وكتب: «هذه المرة مع هاتف.»",
+   "start": 402.28,
+   "end": 410.32
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 410.67,
+   "end": 411.75
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich habe die Mail ausgedruckt und in eine Mappe gelegt. Die Mappe heißt «Das habe ich falsch gemacht».",
+   "ar": "طبعت الرسالة ووضعتها في ملف. الملف اسمه «هذا ما أخطأت فيه».",
+   "start": 412.1,
+   "end": 419.06
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Wie viele Mails sind in der Mappe?",
+   "ar": "وكم رسالة في الملف؟",
+   "start": 419.41,
+   "end": 421.93
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Vier. Und jede hat einen Prozess verändert.",
+   "ar": "أربع. وكل واحدة غيّرت إجراءً.",
+   "start": 422.28,
+   "end": 426.6
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und die nächste?",
+   "ar": "وماذا عن التالية؟",
+   "start": 426.95,
+   "end": 428.43
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Die nächste kommt im Januar. Sie kommt immer im Januar.",
+   "ar": "التالية تأتي في يناير. إنها تأتي دائماً في يناير.",
+   "start": 428.78,
+   "end": 432.82
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Was hast du gelernt?",
+   "ar": "وماذا تعلمتِ؟",
+   "start": 433.17,
+   "end": 434.93
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Dass eine Beschwerde kein Angriff ist. Es ist eine Nachricht von jemandem, der noch Hoffnung hatte.",
+   "ar": "أن الشكوى ليست هجوماً. إنها رسالة من شخص كان لا يزال لديه أمل.",
+   "start": 435.28,
+   "end": 442.04
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Und der Ton?",
+   "ar": "وماذا عن النبرة؟",
+   "start": 442.39,
+   "end": 444.23
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Der Ton ist das, was der andere nicht mehr kontrollieren konnte. Der Inhalt ist das, was ich kontrollieren kann.",
+   "ar": "النبرة هي ما لم يعد الآخر قادراً على التحكم فيه. والمضمون هو ما أستطيع التحكم فيه.",
+   "start": 444.58,
+   "end": 452.42
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Sag den Satz für heute.",
+   "ar": "قولي جملة اليوم.",
+   "start": 452.77,
+   "end": 455.09
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Eine Beschwerde, die man wegwirft, kommt wieder. Nur dann von jemand anderem, und lauter.",
+   "ar": "الشكوى التي يرميها المرء تعود. لكنها حينها من شخص آخر، وبصوت أعلى.",
+   "start": 456.09,
+   "end": 462.49
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 462.84,
+   "end": 466.88
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Aus dem Anruf wurde ein Prozess: elf Anrufe in drei Monaten.",
+   "ar": "نتج عن المكالمة إجراء: إحدى عشرة مكالمة في ثلاثة أشهر.",
+   "start": 467.23,
+   "end": 473.27
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "In sieben Fällen sind die Leute zurückgekommen.",
+   "ar": "في سبع حالات عاد الناس.",
+   "start": 473.62,
+   "end": 476.7
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Der Mann hat für zwei Leute neu gebucht, diesmal mit Telefon.",
+   "ar": "حجز الرجل لشخصين من جديد، هذه المرة مع هاتف.",
+   "start": 477.05,
+   "end": 482.45
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Die Mappe heißt «Das habe ich falsch gemacht» und enthält vier Mails.",
+   "ar": "الملف اسمه «هذا ما أخطأت فيه» ويحوي أربع رسائل.",
+   "start": 482.8,
+   "end": 488.24
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Jede dieser Mails hat einen Prozess verändert.",
+   "ar": "كل رسالة منها غيّرت إجراءً.",
+   "start": 488.59,
+   "end": 491.99
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "«Buchen» heißt: einen Termin oder einen Platz fest machen.",
+   "ar": "«Buchen» تعني: تثبيت موعد أو مقعد.",
+   "start": 492.34,
+   "end": 497.3
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "«Die Mappe» ist ein Ordner für Papiere.",
+   "ar": "«Die Mappe» هو ملف للأوراق.",
+   "start": 497.65,
+   "end": 501.13
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "«Die Hoffnung» ist die Erwartung, dass etwas besser wird.",
+   "ar": "«Die Hoffnung» هو توقع أن يتحسن شيء.",
+   "start": 501.48,
+   "end": 505.52
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Eine Beschwerde ist eine Nachricht von jemandem, der noch Hoffnung hatte.",
+   "ar": "الشكوى رسالة من شخص كان لا يزال لديه أمل.",
+   "start": 506.52,
+   "end": 511.04
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 511.39,
+   "end": 515.67
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Wie viele Sätze hatte die Mail?",
+   "ar": "وكم جملة كانت في الرسالة؟",
+   "start": 516.02,
+   "end": 518.74
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Vier, ohne Gruß.",
+   "ar": "أربعاً، بلا تحية.",
+   "start": 519.09,
+   "end": 521.57
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Wie viele Wochen hat Anna gewartet, bevor sie anrief?",
+   "ar": "وكم أسبوعاً انتظرت آنا قبل أن تتصل؟",
+   "start": 521.92,
+   "end": 526.12
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Eine Woche.",
+   "ar": "أسبوعاً.",
+   "start": 526.47,
+   "end": 527.87
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Wie viele Leute sind zurückgekommen?",
+   "ar": "وكم شخصاً عادوا؟",
+   "start": 528.22,
+   "end": 530.98
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sieben von elf.",
+   "ar": "سبعة من أحد عشر.",
+   "start": 531.33,
+   "end": 533.25
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 533.6,
+   "end": 536.36
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Wie viele Sätze hatte die Mail?",
+   "ar": "وكم جملة كانت في الرسالة؟",
+   "start": 536.71,
+   "end": 539.35
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Vier, ohne Gruß.",
+   "ar": "أربعاً، بلا تحية.",
+   "start": 539.7,
+   "end": 541.98
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Wie viele Wochen hat Anna gewartet, bevor sie anrief?",
+   "ar": "وكم أسبوعاً انتظرت آنا قبل أن تتصل؟",
+   "start": 542.33,
+   "end": 546.65
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Eine Woche.",
+   "ar": "أسبوعاً.",
+   "start": 547.0,
+   "end": 548.44
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Wie viele Leute sind zurückgekommen?",
+   "ar": "وكم شخصاً عادوا؟",
+   "start": 548.79,
+   "end": 551.51
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Sieben von elf.",
+   "ar": "سبعة من أحد عشر.",
+   "start": 551.86,
+   "end": 553.94
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 554.29,
+   "end": 560.37
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Was stimmte an der Beschwerde nicht? Ihre Runde.",
+   "ar": "وما غير الصحيح في الشكوى؟ دوركم.",
+   "start": 560.72,
+   "end": 564.28
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die vier Wochen. Es waren elf Tage.",
+   "ar": "الأربعة أسابيع. كانت أحد عشر يوماً.",
+   "start": 569.96,
+   "end": 573.92
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Was stimmte daran? Ihre Runde.",
+   "ar": "وما الصحيح فيها؟ دوركم.",
+   "start": 574.27,
+   "end": 576.99
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Die zwei Abbrüche, und dass niemand angerufen hat.",
+   "ar": "الانقطاعان، وأن أحداً لم يتصل.",
+   "start": 582.67,
+   "end": 586.83
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Womit hat Anna angefangen? Ihre Runde.",
+   "ar": "وبماذا بدأت آنا؟ دوركم.",
+   "start": 587.18,
+   "end": 590.9
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Mit dem Inhalt, nicht mit dem Ton.",
+   "ar": "بالمضمون، لا بالنبرة.",
+   "start": 596.58,
+   "end": 599.82
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Was ist aus der Beschwerde geworden? Ihre Runde.",
+   "ar": "وماذا نتج عن الشكوى؟ دوركم.",
+   "start": 600.17,
+   "end": 603.93
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ein Prozess: elf Anrufe, sieben sind zurückgekommen.",
+   "ar": "إجراء: إحدى عشرة مكالمة، وعاد سبعة.",
+   "start": 604.93,
+   "end": 610.05
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: Passiv ohne «werden». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: المبني للمجهول دون «werden». استمعوا إلى الأمثلة.",
+   "start": 610.4,
+   "end": 615.56
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Die Mail ist bis Freitag zu beantworten.",
+   "ar": "يجب الرد على الرسالة حتى الجمعة.",
+   "start": 615.91,
+   "end": 619.35
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Das Problem ist sofort zu lösen.",
+   "ar": "المشكلة يجب حلها فوراً.",
+   "start": 619.7,
+   "end": 622.46
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Die Zahlen lassen sich prüfen.",
+   "ar": "يمكن التحقق من الأرقام.",
+   "start": 622.81,
+   "end": 625.21
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "«Sein + zu + Infinitiv» bedeutet: es muss getan werden.",
+   "ar": "«Sein + zu + Infinitiv» تعني: يجب أن يُفعل.",
+   "start": 625.56,
+   "end": 632.0
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Es klingt sachlicher als «muss» und ein bisschen strenger.",
+   "ar": "تبدو أكثر موضوعية من «muss» وأكثر صرامة قليلاً.",
+   "start": 632.35,
+   "end": 636.91
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "«Sich lassen + Infinitiv» bedeutet: es ist möglich.",
+   "ar": "«Sich lassen + Infinitiv» تعني: من الممكن.",
+   "start": 637.26,
+   "end": 641.94
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Statt «Das kann geprüft werden» sagt man kürzer: Das lässt sich prüfen.",
+   "ar": "بدل «يمكن التحقق من ذلك» يقال بإيجاز: «Das lässt sich prüfen».",
+   "start": 642.29,
+   "end": 648.13
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "In Berichten und Anweisungen sind beide Formen häufig.",
+   "ar": "في التقارير والتعليمات تكون الصيغتان شائعتين.",
+   "start": 648.48,
+   "end": 652.68
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Mail ist bis Freitag zu beantworten.",
+   "ar": "ومرة أخرى: يجب الرد على الرسالة حتى الجمعة.",
+   "start": 653.68,
+   "end": 657.84
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 658.19,
+   "end": 663.07
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Sie haben in zwei Punkten recht.",
+   "ar": "أنت محق في نقطتين.",
+   "start": 663.42,
+   "end": 665.98
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Ich sage Ihnen, was wir ändern.",
+   "ar": "سأخبرك بما سنغيّره.",
+   "start": 666.33,
+   "end": 668.61
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Die Form war Ihre, der Anlass war unserer.",
+   "ar": "الشكل شكلُك، والمناسبة منّا.",
+   "start": 668.96,
+   "end": 672.72
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Anruf statt Formular.",
+   "ar": "مكالمة بدل الاستمارة.",
+   "start": 673.07,
+   "end": 675.35
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Die Mail ist bis Freitag zu beantworten.",
+   "ar": "يجب الرد على الرسالة حتى الجمعة.",
+   "start": 675.7,
+   "end": 678.7
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Das Problem lässt sich sofort lösen.",
+   "ar": "يمكن حل المشكلة فوراً.",
+   "start": 679.05,
+   "end": 682.05
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Die Antwort zählt, nicht die Beschwerde.",
+   "ar": "الجواب هو ما يهم، لا الشكوى.",
+   "start": 682.4,
+   "end": 685.2
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Eine Beschwerde ist eine Nachricht von jemandem, der noch Hoffnung hatte.",
+   "ar": "الشكوى رسالة من شخص كان لا يزال لديه أمل.",
+   "start": 686.2,
+   "end": 690.96
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für eine Antwort auf eine Beschwerde.",
+   "ar": "التمرين الأخير: ست جمل للرد على شكوى.",
+   "start": 691.31,
+   "end": 695.99
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ich rufe wegen Ihrer Mail an.",
+   "ar": "أتصل بشأن رسالتك.",
+   "start": 696.34,
+   "end": 698.74
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Sie haben in zwei Punkten recht.",
+   "ar": "أنت محق في نقطتين.",
+   "start": 699.09,
+   "end": 701.97
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Der Ton war Ihre Entscheidung, der Anlass war unsere.",
+   "ar": "النبرة كانت قرارك، والمناسبة كانت منّا.",
+   "start": 702.32,
+   "end": 706.88
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ich sage Ihnen drei Dinge, die wir ändern.",
+   "ar": "سأخبرك بثلاثة أمور سنغيّرها.",
+   "start": 707.23,
+   "end": 710.51
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Die Änderung ist bis Ende des Monats umzusetzen.",
+   "ar": "التغيير يجب تنفيذه حتى نهاية الشهر.",
+   "start": 710.86,
+   "end": 714.54
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Das lässt sich prüfen, und ich melde mich am Freitag.",
+   "ar": "يمكن التحقق من ذلك، وسأتواصل معك يوم الجمعة.",
+   "start": 714.89,
+   "end": 718.81
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 719.16,
+   "end": 725.6
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich rufe wegen Ihrer Mail an.",
+   "ar": "الجملة الأولى: أتصل بشأن رسالتك.",
+   "start": 725.95,
+   "end": 729.87
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich rufe wegen Ihrer Mail an. Ihre Runde.",
+   "ar": "ومرة أخرى: أتصل بشأن رسالتك. دوركم.",
+   "start": 730.22,
+   "end": 735.98
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Sie haben in zwei Punkten recht.",
+   "ar": "الجملة الثانية: أنت محق في نقطتين.",
+   "start": 741.66,
+   "end": 745.82
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie haben in zwei Punkten recht. Ihre Runde.",
+   "ar": "ومرة أخرى: أنت محق في نقطتين. دوركم.",
+   "start": 746.17,
+   "end": 751.25
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich sage Ihnen, was wir ändern.",
+   "ar": "الجملة الثالثة: سأخبرك بما سنغيّره.",
+   "start": 756.93,
+   "end": 760.53
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich sage Ihnen, was wir ändern. Ihre Runde.",
+   "ar": "ومرة أخرى: سأخبرك بما سنغيّره. دوركم.",
+   "start": 760.88,
+   "end": 765.56
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Nummer vier. Anruf statt Formular.",
+   "ar": "الجملة الرابعة: مكالمة بدل الاستمارة.",
+   "start": 771.24,
+   "end": 774.6
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Noch einmal: Anruf statt Formular. Ihre Runde.",
+   "ar": "ومرة أخرى: مكالمة بدل الاستمارة. دوركم.",
+   "start": 774.95,
+   "end": 779.79
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Die Mail ist bis Freitag zu beantworten.",
+   "ar": "الجملة الخامسة: يجب الرد على الرسالة حتى الجمعة.",
+   "start": 785.47,
+   "end": 790.27
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Mail ist bis Freitag zu beantworten. Ihre Runde.",
+   "ar": "ومرة أخرى: يجب الرد على الرسالة حتى الجمعة. دوركم.",
+   "start": 790.62,
+   "end": 797.34
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Das lässt sich prüfen.",
+   "ar": "الجملة السادسة: يمكن التحقق من ذلك.",
+   "start": 803.02,
+   "end": 806.18
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das lässt sich prüfen. Ihre Runde.",
+   "ar": "ومرة أخرى: يمكن التحقق من ذلك. دوركم.",
+   "start": 806.53,
+   "end": 811.13
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Die Antwort zählt, nicht die Beschwerde.",
+   "ar": "الجملة السابعة: الجواب هو ما يهم، لا الشكوى.",
+   "start": 816.81,
+   "end": 821.29
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Antwort zählt, nicht die Beschwerde. Ihre Runde.",
+   "ar": "ومرة أخرى: الجواب هو ما يهم، لا الشكوى. دوركم.",
+   "start": 821.64,
+   "end": 827.36
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich melde mich am Freitag.",
+   "ar": "الجملة الثامنة: سأتواصل معك يوم الجمعة.",
+   "start": 833.04,
+   "end": 836.4
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich melde mich am Freitag. Ihre Runde.",
+   "ar": "ومرة أخرى: سأتواصل معك يوم الجمعة. دوركم.",
+   "start": 836.75,
+   "end": 841.95
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer neun. Jede Beschwerde hat einen Inhalt.",
+   "ar": "الجملة التاسعة: لكل شكوى مضمون.",
+   "start": 847.63,
+   "end": 851.95
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jede Beschwerde hat einen Inhalt. Ihre Runde.",
+   "ar": "ومرة أخرى: لكل شكوى مضمون. دوركم.",
+   "start": 852.3,
+   "end": 858.06
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Der Ton ist nicht meine Entscheidung.",
+   "ar": "الجملة العاشرة: النبرة ليست قراري.",
+   "start": 863.74,
+   "end": 868.06
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Ton ist nicht meine Entscheidung. Ihre Runde.",
+   "ar": "ومرة أخرى: النبرة ليست قراري. دوركم.",
+   "start": 869.06,
+   "end": 874.42
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 880.1,
+   "end": 882.98
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Sätze, mit denen Sie auf eine unfreundliche Mail antworten.",
+   "ar": "المهمة الأولى: اكتبوا ثلاث جمل تردون بها على رسالة غير ودودة.",
+   "start": 883.33,
+   "end": 890.53
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt zwei Sätze mit «sein + zu + Infinitiv».",
+   "ar": "المهمة الثانية: اكتبوا جملتين بـ «sein + zu + Infinitiv».",
+   "start": 890.88,
+   "end": 897.36
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt zwei Sätze mit «sich lassen».",
+   "ar": "المهمة الثالثة: اكتبوا جملتين بـ «sich lassen».",
+   "start": 897.71,
+   "end": 902.91
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 903.26,
+   "end": 909.18
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 909.53,
+   "end": 914.57
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 914.92,
+   "end": 919.76
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hält Anna Rückschau auf zwei Jahre, und sie zählt nicht nur, was sie geschafft hat, sondern auch, was sie aufgegeben hat.",
+   "ar": "في الحلقة القادمة تنظر آنا إلى العامين الماضيين، ولا تعد فقط ما أنجزته، بل أيضاً ما تخلت عنه.",
+   "start": 920.11,
+   "end": 930.23
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 930.58,
+   "end": 935.7
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 936.05,
+   "end": 942.17
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 942.52,
+   "end": 947.28
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الأول.",
+   "start": 947.63,
+   "end": 952.27
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 952.62,
+   "end": 956.14
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 956.49,
+   "end": 962.05
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 962.4,
+   "end": 966.56
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 966.91,
+   "end": 970.43
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "b5984015",
+  "prefix": "de-c1-ep18"
+ }
+}

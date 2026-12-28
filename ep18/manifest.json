@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep18",
+ "order": 18,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Beschwerde",
+ "titleAr": "الشكوى",
+ "durationSeconds": 970.43,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23194194,
+   "sha256": "4f0db8298c8c3f0f8e165ec5c3daae6bfceac4754710a49c43fea9a82ea37e8f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16215027,
+   "sha256": "8c0737332924675ec075e40c3db62d7612a29274e3b630bdf27776ecbc653af2"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13267873,
+   "sha256": "3ebe9daf9b38a93c02844a37d67b6671550433d6fb9c20fdb326519d0bc2d4fb"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "b5984015",
+  "prefix": "de-c1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 19799,
+ "arVttSha256": "1cbee9b63b3fe736e8850465411ff0c69b767d9bdaae290531df6c9066da8f05",
+ "arabicLatinLines": []
+}

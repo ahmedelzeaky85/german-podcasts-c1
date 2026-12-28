@@ -1,0 +1,1616 @@
+{
+ "id": "de-c1-ep16",
+ "kind": "podcast",
+ "level": "C1",
+ "order": 16,
+ "titleEn": "Das Vorstellungsgespräch",
+ "titleAr": "مقابلة العمل",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1011.46,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep16/720.mp4",
+   "bytes": 24628974,
+   "producerVerified": false,
+   "sha256": "58666e06eaa69d726c9d9758e54c43172a87ba6a6e29e7f2fb6aa73d89591bbb"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep16/480.mp4",
+   "bytes": 17270861,
+   "producerVerified": false,
+   "sha256": "d22cc9da3d3db7444bfea43bbb8570336fb9583ea956a0100f6dae6feaee8060"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep16/240.mp4",
+   "bytes": 14052994,
+   "producerVerified": false,
+   "sha256": "c632a1ecf670842237dfa067f444231aed6bd03791dbd4007ef631dfeeab5c44"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep16/ep16.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.32
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau C1, Folge sechzehn.",
+   "ar": "هذا المستوى المتقدم الأول، الحلقة السادسة عشرة.",
+   "start": 7.67,
+   "end": 11.83
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna sitzt zum ersten Mal auf der anderen Seite des Tisches: Sie wird selbst beworben.",
+   "ar": "تجلس آنا لأول مرة على الجانب الآخر من الطاولة: تُجرى معها مقابلة عمل.",
+   "start": 12.18,
+   "end": 18.58
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie hat zehn Jahre Bewerbungen gelesen. Und jetzt merkt sie, dass sie nicht weiß, wie man antwortet.",
+   "ar": "قرأت عشر سنوات من طلبات التوظيف. والآن تدرك أنها لا تعرف كيف تجيب.",
+   "start": 18.93,
+   "end": 26.37
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Das Vorstellungsgespräch».",
+   "ar": "القصة عنوانها «مقابلة العمل».",
+   "start": 26.72,
+   "end": 30.4
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um eine Frage nach dem Gehalt, um eine Schwäche, die keine ist, und um einen Satz, den sie lieber nicht gesagt hätte.",
+   "ar": "الأمر يتعلق بسؤال عن الراتب، وبضعف ليس ضعفاً، وبجملة كانت تفضل ألا تقولها.",
+   "start": 30.75,
+   "end": 39.71
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.06,
+   "end": 44.98
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 45.33,
+   "end": 50.93
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 51.28,
+   "end": 57.36
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 58.36,
+   "end": 60.96
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Du bewirbst dich bei einer anderen Firma?",
+   "ar": "أنت تتقدمين إلى شركة أخرى؟",
+   "start": 61.31,
+   "end": 64.27
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich bewerbe mich zum ersten Mal seit elf Jahren. Und ich habe drei Nächte schlecht geschlafen.",
+   "ar": "أتقدم لأول مرة منذ إحدى عشرة سنة. ونمت ثلاث ليالٍ بشكل سيئ.",
+   "start": 64.62,
+   "end": 71.18
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Warum bewirbst du dich überhaupt?",
+   "ar": "ولماذا تتقدمين أصلاً؟",
+   "start": 71.53,
+   "end": 73.89
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Weil ich wissen will, was ich wert bin. Auf dem Markt, nicht in meiner Abteilung.",
+   "ar": "لأنني أريد أن أعرف قيمتي. في السوق، لا في قسمي.",
+   "start": 74.24,
+   "end": 79.44
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und das ist ein guter Grund.",
+   "ar": "وهذا سبب جيد.",
+   "start": 79.79,
+   "end": 81.99
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Es ist der einzige Grund, den ich niemandem erklären muss.",
+   "ar": "إنه السبب الوحيد الذي لا أحتاج أن أشرحه لأحد.",
+   "start": 82.34,
+   "end": 86.38
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Wie bereitest du dich vor?",
+   "ar": "وكيف تستعدين؟",
+   "start": 86.73,
+   "end": 88.85
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich habe dreißig Fragen aufgeschrieben. Und für jede eine Antwort von neunzig Sekunden.",
+   "ar": "كتبت ثلاثين سؤالاً. ولكل سؤال جواب من تسعين ثانية.",
+   "start": 89.2,
+   "end": 95.8
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Warum neunzig Sekunden?",
+   "ar": "ولماذا تسعون ثانية؟",
+   "start": 96.15,
+   "end": 98.63
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Weil eine Antwort von drei Minuten sagt: ich habe keine Struktur. Und eine von zwanzig sagt: ich habe kein Beispiel.",
+   "ar": "لأن جواباً من ثلاث دقائق يعني: لا هيكل عندي. وجواباً من عشرين يعني: لا مثال عندي.",
+   "start": 98.98,
+   "end": 107.7
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und die schwierigste Frage?",
+   "ar": "وما أصعب سؤال؟",
+   "start": 108.05,
+   "end": 110.69
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "«Was ist Ihre größte Schwäche?»",
+   "ar": "«ما أكبر ضعف لديك؟»",
+   "start": 111.04,
+   "end": 114.0
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und deine Antwort?",
+   "ar": "وما جوابك؟",
+   "start": 114.35,
+   "end": 116.35
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich sage: «Ich übernehme zu viel, und ich merke es zu spät.»",
+   "ar": "أقول: «أتحمل أكثر من اللازم، وأدرك ذلك متأخراً.»",
+   "start": 116.7,
+   "end": 121.34
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Das ist eine ehrliche Antwort.",
+   "ar": "هذا جواب صادق.",
+   "start": 121.69,
+   "end": 123.93
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Es ist eine ehrliche Antwort und eine gefährliche. Wer das sagt, sagt auch: ich habe es nicht im Griff.",
+   "ar": "إنه جواب صادق وخطير. من يقول ذلك يقول أيضاً: لا أسيطر على الأمر.",
+   "start": 124.28,
+   "end": 132.48
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Und was machst du dann?",
+   "ar": "وماذا تفعلين حينها؟",
+   "start": 132.83,
+   "end": 134.91
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ich sage den zweiten Teil dazu: «Ich habe es im letzten Jahr geändert. Ich führe eine Liste mit dem, was ich abgegeben habe.»",
+   "ar": "أقول الشطر الثاني أيضاً: «غيّرت ذلك في العام الماضي. أدير قائمة بما سلّمته لغيري.»",
+   "start": 135.26,
+   "end": 145.02
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Also eine Schwäche mit einem Beweis.",
+   "ar": "إذاً ضعف مع دليل.",
+   "start": 145.37,
+   "end": 148.45
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Eine Schwäche mit einem Beweis ist keine Schwäche mehr. Sie ist eine Geschichte mit einem Ende.",
+   "ar": "الضعف مع الدليل لم يعد ضعفاً. إنه قصة لها نهاية.",
+   "start": 148.8,
+   "end": 155.2
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und die Frage nach dem Gehalt?",
+   "ar": "وماذا عن سؤال الراتب؟",
+   "start": 155.55,
+   "end": 158.11
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Vor der habe ich am meisten Angst. Ich habe eine Zahl, und ich habe sie dreimal geprüft.",
+   "ar": "من هذا السؤال أخاف أكثر. لديّ رقم، وقد راجعته ثلاث مرات.",
+   "start": 158.46,
+   "end": 164.5
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Und die Zahl ist?",
+   "ar": "وما الرقم؟",
+   "start": 164.85,
+   "end": 166.81
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Achtzigtausend. Und ich sage sie, ohne zu lächeln und ohne mich zu entschuldigen.",
+   "ar": "ثمانون ألفاً. وأقوله دون ابتسامة ودون اعتذار.",
+   "start": 167.16,
+   "end": 174.08
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Warum ohne Lächeln?",
+   "ar": "ولماذا دون ابتسامة؟",
+   "start": 174.43,
+   "end": 176.35
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Weil ein Lächeln nach einer Zahl klingt wie ein Vorschlag. Und ich mache kein Angebot, ich nenne eine Zahl.",
+   "ar": "لأن الابتسامة بعد رقم تبدو كاقتراح. وأنا لا أقدم عرضاً، بل أذكر رقماً.",
+   "start": 177.35,
+   "end": 184.59
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 184.94,
+   "end": 189.98
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Anna bewirbt sich zum ersten Mal seit elf Jahren.",
+   "ar": "تتقدم آنا لأول مرة منذ إحدى عشرة سنة.",
+   "start": 190.33,
+   "end": 194.81
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Sie will wissen, was sie auf dem Markt wert ist.",
+   "ar": "تريد أن تعرف قيمتها في السوق.",
+   "start": 195.16,
+   "end": 198.8
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Dreißig Fragen, jede Antwort neunzig Sekunden.",
+   "ar": "ثلاثون سؤالاً، وكل جواب تسعون ثانية.",
+   "start": 199.15,
+   "end": 203.67
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ihre Schwäche: «Ich übernehme zu viel, und ich merke es zu spät.»",
+   "ar": "ضعفها: «أتحمل أكثر من اللازم، وأدرك ذلك متأخراً.»",
+   "start": 204.02,
+   "end": 208.9
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Sie nennt achtzigtausend, ohne zu lächeln.",
+   "ar": "تذكر ثمانين ألفاً، دون ابتسامة.",
+   "start": 209.25,
+   "end": 212.53
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "«Sich bewerben» heißt: sich um eine Stelle bemühen.",
+   "ar": "«Sich bewerben» تعني: التقدم لوظيفة.",
+   "start": 212.88,
+   "end": 217.4
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«Die Schwäche» ist das, was man nicht gut kann.",
+   "ar": "«Die Schwäche» هو ما لا يجيده المرء.",
+   "start": 217.75,
+   "end": 221.07
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Übernehmen» heißt hier: Arbeit an sich nehmen.",
+   "ar": "«Übernehmen» تعني هنا: أخذ العمل على عاتقه.",
+   "start": 221.42,
+   "end": 225.14
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Eine Schwäche mit einem Beweis ist eine Geschichte mit einem Ende.",
+   "ar": "الضعف مع الدليل قصة لها نهاية.",
+   "start": 226.14,
+   "end": 231.46
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Und dann war das Gespräch. Wie viele Leute waren im Raum?",
+   "ar": "ثم جاءت المقابلة. وكم شخصاً كانوا في القاعة؟",
+   "start": 231.81,
+   "end": 236.21
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Zwei. Eine Frau aus der Personalabteilung und der Mann, der später mein Chef wäre.",
+   "ar": "اثنان. امرأة من الموارد البشرية، والرجل الذي سيكون مديري لاحقاً.",
+   "start": 236.56,
+   "end": 242.32
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Und der Anfang?",
+   "ar": "وماذا عن البداية؟",
+   "start": 242.67,
+   "end": 244.31
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Der Anfang war freundlich und leer. Fünf Minuten über den Weg hierher und über das Wetter.",
+   "ar": "كانت البداية ودودة وفارغة. خمس دقائق عن الطريق إلى هنا وعن الطقس.",
+   "start": 244.66,
+   "end": 252.38
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 252.73,
+   "end": 253.85
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Dann kam die Frage, auf die ich vorbereitet war: «Erzählen Sie von einem Projekt, das schiefgegangen ist.»",
+   "ar": "ثم جاء السؤال الذي كنت مستعدة له: «احكِ عن مشروع لم ينجح.»",
+   "start": 254.2,
+   "end": 261.32
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Und du hattest eins.",
+   "ar": "وكان معك واحد.",
+   "start": 261.67,
+   "end": 263.35
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Ich hatte eins und ich habe es in neunzig Sekunden erzählt. Mit drei Zahlen und einem Satz über meinen Anteil.",
+   "ar": "كان معي واحد، وحكيته في تسعين ثانية. بثلاثة أرقام وجملة عن نصيبي فيه.",
+   "start": 263.7,
+   "end": 271.1
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und der Satz über deinen Anteil?",
+   "ar": "وماذا عن الجملة عن نصيبك؟",
+   "start": 271.45,
+   "end": 273.97
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Der Fehler war meine Entscheidung, nicht das Team.»",
+   "ar": "قلت: «الخطأ كان قراري، لا قرار الفريق.»",
+   "start": 274.32,
+   "end": 279.28
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Das ist mutig in einem Gespräch.",
+   "ar": "هذا شجاع في مقابلة.",
+   "start": 279.63,
+   "end": 282.19
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Das ist das Einzige, was in einem Gespräch wirklich zählt. Wer alles auf das Team schiebt, hat kein Team geführt.",
+   "ar": "هذا هو الشيء الوحيد المهم فعلاً في مقابلة. من يرمي كل شيء على الفريق لم يقد فريقاً.",
+   "start": 282.54,
+   "end": 290.9
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und die Schwäche?",
+   "ar": "وماذا عن الضعف؟",
+   "start": 291.25,
+   "end": 292.85
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Die Schwäche kam nach vierzig Minuten. Und ich habe sie gesagt, wie ich sie geübt hatte.",
+   "ar": "جاء سؤال الضعف بعد أربعين دقيقة. وقلته كما تدرّبت عليه.",
+   "start": 293.2,
+   "end": 299.64
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعد ذلك؟",
+   "start": 299.99,
+   "end": 301.07
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Dann hat der Mann gesagt: «Das ist interessant. Wir haben genau dieses Problem auch.»",
+   "ar": "ثم قال الرجل: «هذا مثير للاهتمام. لدينا هذا المشكلة نفسها.»",
+   "start": 301.42,
+   "end": 308.02
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und du hast etwas gesagt, das du lieber nicht gesagt hättest.",
+   "ar": "وقلتِ شيئاً كنت تفضلين عدم قوله.",
+   "start": 308.37,
+   "end": 312.69
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Dann sollten Sie mich einstellen.» Und danach war es zwei Sekunden still.",
+   "ar": "قلت: «إذاً يجب أن توظفوني.» وبعدها ساد الصمت ثانيتين.",
+   "start": 313.04,
+   "end": 318.88
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "War das falsch?",
+   "ar": "هل كان ذلك خطأً؟",
+   "start": 319.23,
+   "end": 320.79
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Es war nicht falsch, es war zu schnell. Ich habe einen Witz gemacht, wo eine Frage besser gewesen wäre.",
+   "ar": "لم يكن خطأً، كان متسرعاً. ألقيت نكتة كان سؤال أفضل منها.",
+   "start": 321.14,
+   "end": 329.1
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Welche Frage?",
+   "ar": "وأي سؤال؟",
+   "start": 329.45,
+   "end": 331.05
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "«Wie gehen Sie heute damit um?» Das hätte mir zwanzig Minuten Information gegeben und ihm das Gefühl, gefragt zu werden.",
+   "ar": "«كيف تتعاملون مع ذلك اليوم؟» كان سيعطيني عشرين دقيقة من المعلومات ويعطيه شعوراً بأنه مسؤول عن السؤال.",
+   "start": 332.05,
+   "end": 339.61
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 339.96,
+   "end": 344.28
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Im Raum waren zwei Leute: Personalabteilung und der spätere Chef.",
+   "ar": "في القاعة كان شخصان: الموارد البشرية والمدير المستقبلي.",
+   "start": 344.63,
+   "end": 349.95
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Anna erzählt ein gescheitertes Projekt in neunzig Sekunden, mit drei Zahlen.",
+   "ar": "تحكي آنا عن مشروع فاشل في تسعين ثانية، بثلاثة أرقام.",
+   "start": 350.3,
+   "end": 356.3
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Sie sagt: «Der Fehler war meine Entscheidung, nicht das Team.»",
+   "ar": "تقول: «الخطأ كان قراري، لا قرار الفريق.»",
+   "start": 356.65,
+   "end": 361.73
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Er sagt: «Wir haben genau dieses Problem auch.»",
+   "ar": "يقول: «لدينا هذه المشكلة نفسها أيضاً.»",
+   "start": 362.08,
+   "end": 366.16
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ihr Satz «Dann sollten Sie mich einstellen» war zu schnell.",
+   "ar": "جملتها «إذاً يجب أن توظفوني» كانت متسرعة.",
+   "start": 366.51,
+   "end": 371.03
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "«Schiefgehen» heißt: nicht funktionieren, scheitern.",
+   "ar": "«Schiefgehen» تعني: ألا ينجح الأمر، أن يفشل.",
+   "start": 371.38,
+   "end": 375.22
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "«Der Anteil» ist der Teil, den man selbst beigetragen hat.",
+   "ar": "«Der Anteil» هو الجزء الذي أسهم به المرء نفسه.",
+   "start": 375.57,
+   "end": 380.65
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "«Schieben auf» heißt: die Verantwortung bei anderen suchen.",
+   "ar": "«Schieben auf» تعني: إلقاء المسؤولية على الآخرين.",
+   "start": 381.0,
+   "end": 385.64
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Eine Frage ist oft besser als ein Witz.",
+   "ar": "السؤال غالباً أفضل من النكتة.",
+   "start": 386.64,
+   "end": 389.76
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und das Gehalt?",
+   "ar": "وماذا عن الراتب؟",
+   "start": 390.11,
+   "end": 392.03
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das Gehalt kam am Ende. Und ich habe die Zahl gesagt, so wie ich sie geübt hatte.",
+   "ar": "جاء الراتب في النهاية. وقلت الرقم كما تدرّبت عليه.",
+   "start": 392.38,
+   "end": 398.3
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Und sie?",
+   "ar": "وماذا قالوا؟",
+   "start": 398.65,
+   "end": 399.93
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Sie haben gesagt: «Das ist etwas über unserer Spanne.» Und dann haben sie geschwiegen.",
+   "ar": "قالوا: «هذا أعلى قليلاً من نطاقنا.» ثم صمتوا.",
+   "start": 400.28,
+   "end": 406.48
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 406.83,
+   "end": 407.99
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich habe nicht sofort nachgegeben. Ich habe gefragt: «Wie viel über der Spanne?»",
+   "ar": "لم أتنازل فوراً. سألت: «كم أعلى من النطاق؟»",
+   "start": 408.34,
+   "end": 414.42
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا قالوا؟",
+   "start": 414.77,
+   "end": 415.85
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Fünftausend. Und ich habe gesagt: «Dann sprechen wir über die Aufgaben, nicht über die Zahl.»",
+   "ar": "خمسة آلاف. وقلت: «إذاً لنتحدث عن المهام، لا عن الرقم.»",
+   "start": 416.2,
+   "end": 422.48
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und was ist passiert?",
+   "ar": "وماذا حدث؟",
+   "start": 422.83,
+   "end": 424.95
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Sie haben mir die Aufgaben gezeigt, und die Aufgaben waren größer als die Stelle.",
+   "ar": "عرضوا عليّ المهام، وكانت المهام أكبر من الوظيفة.",
+   "start": 425.3,
+   "end": 431.3
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Also hast du mehr bekommen.",
+   "ar": "إذاً حصلت على أكثر.",
+   "start": 431.65,
+   "end": 433.89
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich habe achtzigtausend bekommen und eine Zusage für eine Prüfung nach sechs Monaten.",
+   "ar": "حصلت على ثمانين ألفاً ووعداً بمراجعة بعد ستة أشهر.",
+   "start": 434.24,
+   "end": 440.6
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Und nimmst du die Stelle?",
+   "ar": "وهل ستأخذين الوظيفة؟",
+   "start": 440.95,
+   "end": 443.03
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Wochen Bedenkzeit. Und ich habe zum ersten Mal das Gefühl, dass ich wählen kann.",
+   "ar": "لديّ أسبوعان للتفكير. ولأول مرة أشعر أنني أستطيع الاختيار.",
+   "start": 443.38,
+   "end": 449.98
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Das ist der Unterschied.",
+   "ar": "هذا هو الفرق.",
+   "start": 450.33,
+   "end": 452.45
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Das ist der ganze Unterschied. Wer sich bewirbt, hat eine Alternative. Wer keine hat, hat nur einen Chef.",
+   "ar": "هذا هو الفرق كله. من يتقدم لديه بديل. ومن لا بديل لديه، لديه مدير واحد فقط.",
+   "start": 452.8,
+   "end": 460.28
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und was machst du mit dem Angebot?",
+   "ar": "وماذا ستفعلين بالعرض؟",
+   "start": 460.63,
+   "end": 463.35
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich rede mit meinem Chef. Nicht als Drohung, sondern als Information.",
+   "ar": "سأتحدث مع مديري. لا كتهديد، بل كمعلومة.",
+   "start": 463.7,
+   "end": 468.82
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Sag den Satz für heute.",
+   "ar": "قولي جملة اليوم.",
+   "start": 469.17,
+   "end": 471.37
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Wer seinen Wert nur von einem Menschen kennt, kennt ihn nicht. Er kennt nur dessen Meinung.",
+   "ar": "من يعرف قيمته من إنسان واحد لا يعرفها. إنه يعرف رأيه فقط.",
+   "start": 472.37,
+   "end": 479.17
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 479.52,
+   "end": 483.36
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Anna sagt die Zahl ohne Lächeln: achtzigtausend.",
+   "ar": "تقول آنا الرقم دون ابتسامة: ثمانون ألفاً.",
+   "start": 483.71,
+   "end": 488.39
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Sie fragen: «Wie viel über der Spanne?» Sie antworten: fünftausend.",
+   "ar": "تسأل: «كم أعلى من النطاق؟» فيجيبون: خمسة آلاف.",
+   "start": 488.74,
+   "end": 494.02
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Sie sagt: «Dann sprechen wir über die Aufgaben, nicht über die Zahl.»",
+   "ar": "تقول: «إذاً لنتحدث عن المهام، لا عن الرقم.»",
+   "start": 494.37,
+   "end": 499.57
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Sie bekommt achtzigtausend und eine Prüfung nach sechs Monaten.",
+   "ar": "تحصل على ثمانين ألفاً ومراجعة بعد ستة أشهر.",
+   "start": 499.92,
+   "end": 505.0
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Sie hat zwei Wochen Bedenkzeit und das Gefühl, wählen zu können.",
+   "ar": "لديها أسبوعان للتفكير وشعور بأنها تستطيع الاختيار.",
+   "start": 505.35,
+   "end": 509.75
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "«Die Spanne» ist der Bereich zwischen Minimum und Maximum.",
+   "ar": "«Die Spanne» هو النطاق بين الحد الأدنى والأقصى.",
+   "start": 510.1,
+   "end": 514.42
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "«Nachgeben» heißt: seinen Standpunkt aufgeben.",
+   "ar": "«Nachgeben» تعني: التخلي عن موقفه.",
+   "start": 514.77,
+   "end": 518.57
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "«Bedenkzeit» ist die Zeit, die man zum Überlegen bekommt.",
+   "ar": "«Bedenkzeit» هو الوقت المتاح للتفكير.",
+   "start": 518.92,
+   "end": 523.88
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "«Die Drohung» ist ein Satz, der Angst machen soll.",
+   "ar": "«Die Drohung» جملة تهدف إلى التخويف.",
+   "start": 524.23,
+   "end": 528.11
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Wer keine Alternative hat, hat nur einen Chef.",
+   "ar": "ومن لا بديل لديه، لديه مدير واحد فقط.",
+   "start": 529.11,
+   "end": 533.15
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 533.5,
+   "end": 538.62
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Wie viele Fragen hat Anna vorbereitet?",
+   "ar": "وكم سؤالاً أعدّت آنا؟",
+   "start": 538.97,
+   "end": 542.61
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Dreißig, jede Antwort neunzig Sekunden.",
+   "ar": "ثلاثين، وكل جواب تسعون ثانية.",
+   "start": 542.96,
+   "end": 547.12
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Wie hoch war ihre Zahl?",
+   "ar": "وكم كان رقمها؟",
+   "start": 547.47,
+   "end": 549.83
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Achtzigtausend.",
+   "ar": "ثمانون ألفاً.",
+   "start": 550.18,
+   "end": 552.38
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Wie viel lag sie über der Spanne?",
+   "ar": "وكم كان أعلى من النطاق؟",
+   "start": 552.73,
+   "end": 555.25
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Fünftausend.",
+   "ar": "خمسة آلاف.",
+   "start": 555.6,
+   "end": 557.2
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 557.55,
+   "end": 560.31
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Wie viele Fragen hat Anna vorbereitet?",
+   "ar": "وكم سؤالاً أعدّت آنا؟",
+   "start": 560.66,
+   "end": 564.1
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Dreißig, jede Antwort neunzig Sekunden.",
+   "ar": "ثلاثين، وكل جواب تسعون ثانية.",
+   "start": 564.45,
+   "end": 568.05
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Wie hoch war ihre Zahl?",
+   "ar": "وكم كان رقمها؟",
+   "start": 568.4,
+   "end": 570.6
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Achtzigtausend.",
+   "ar": "ثمانون ألفاً.",
+   "start": 570.95,
+   "end": 572.95
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Wie viel lag sie über der Spanne?",
+   "ar": "وكم كان أعلى من النطاق؟",
+   "start": 573.3,
+   "end": 575.66
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Fünftausend.",
+   "ar": "خمسة آلاف.",
+   "start": 576.01,
+   "end": 577.73
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 578.08,
+   "end": 583.8
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Warum bewirbt sich Anna? Ihre Runde.",
+   "ar": "لماذا تتقدم آنا؟ دوركم.",
+   "start": 584.15,
+   "end": 588.15
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Weil sie wissen will, was sie auf dem Markt wert ist.",
+   "ar": "لأنها تريد أن تعرف قيمتها في السوق.",
+   "start": 593.83,
+   "end": 597.55
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Was ist ihre Schwäche? Ihre Runde.",
+   "ar": "وما ضعفها؟ دوركم.",
+   "start": 597.9,
+   "end": 601.22
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Sie übernimmt zu viel und merkt es zu spät.",
+   "ar": "تتحمل أكثر من اللازم وتدرك ذلك متأخراً.",
+   "start": 606.9,
+   "end": 610.78
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Was hat sie zu schnell gesagt? Ihre Runde.",
+   "ar": "وماذا قالت بسرعة كبيرة؟ دوركم.",
+   "start": 611.13,
+   "end": 614.25
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "«Dann sollten Sie mich einstellen.»",
+   "ar": "«إذاً يجب أن توظفوني.»",
+   "start": 619.93,
+   "end": 622.37
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Was hat sie am Ende gefordert? Ihre Runde.",
+   "ar": "وماذا طلبت في النهاية؟ دوركم.",
+   "start": 622.72,
+   "end": 626.08
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ein Gespräch über die Aufgaben, nicht über die Zahl.",
+   "ar": "حديثاً عن المهام، لا عن الرقم.",
+   "start": 627.08,
+   "end": 631.16
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: Relativsätze mit Präpositionen. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الجمل الوصلية مع حروف الجر. استمعوا إلى الأمثلة.",
+   "start": 631.51,
+   "end": 636.91
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Die Firma, bei der ich mich beworben habe, ist größer als meine.",
+   "ar": "الشركة التي تقدمت إليها أكبر من شركتي.",
+   "start": 637.26,
+   "end": 641.98
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Die Aufgabe, mit der ich anfangen würde, gibt es noch nicht.",
+   "ar": "المهمة التي سأبدأ بها غير موجودة بعد.",
+   "start": 642.33,
+   "end": 646.17
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Die Zahl, über die wir gesprochen haben, war achtzigtausend.",
+   "ar": "الرقم الذي تحدثنا عنه كان ثمانين ألفاً.",
+   "start": 646.52,
+   "end": 651.08
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Die Präposition steht vor dem Relativpronomen, und der Fall hängt von der Präposition ab.",
+   "ar": "حرف الجر يأتي قبل ضمير الوصل، والحالة تعتمد على حرف الجر.",
+   "start": 651.43,
+   "end": 658.83
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "«Bei» und «mit» stehen mit dem Dativ: bei der, mit der.",
+   "ar": "«Bei» و«mit» تأتيان مع حالة الجر: «bei der» و«mit der».",
+   "start": 659.18,
+   "end": 665.58
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "«Über» steht mit dem Akkusativ: über die.",
+   "ar": "«Über» تأتي مع حالة النصب: «über die».",
+   "start": 665.93,
+   "end": 670.29
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Im Gespräch hört man oft «wo» statt Präposition plus Pronomen: die Firma, wo ich war.",
+   "ar": "في الحديث يُسمع غالباً «wo» بدل حرف الجر والضمير: «die Firma, wo ich war».",
+   "start": 670.64,
+   "end": 677.96
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "In der Schriftsprache ist die Form mit Präposition besser.",
+   "ar": "في اللغة المكتوبة الصيغة مع حرف الجر أفضل.",
+   "start": 678.31,
+   "end": 682.71
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Firma, bei der ich mich beworben habe, ist größer als meine.",
+   "ar": "ومرة أخرى: الشركة التي تقدمت إليها أكبر من شركتي.",
+   "start": 683.71,
+   "end": 689.67
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 690.02,
+   "end": 694.54
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ich übernehme zu viel, und ich merke es zu spät.",
+   "ar": "أتحمل أكثر من اللازم، وأدرك ذلك متأخراً.",
+   "start": 694.89,
+   "end": 698.61
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Der Fehler war meine Entscheidung, nicht das Team.",
+   "ar": "الخطأ كان قراري، لا قرار الفريق.",
+   "start": 698.96,
+   "end": 702.6
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Dann sollten Sie mich einstellen.",
+   "ar": "إذاً يجب أن توظفوني.",
+   "start": 702.95,
+   "end": 705.55
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Achtzigtausend, und ich sage es ohne Lächeln.",
+   "ar": "ثمانون ألفاً، وأقوله دون ابتسامة.",
+   "start": 705.9,
+   "end": 709.9
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Wie viel über der Spanne?",
+   "ar": "كم أعلى من النطاق؟",
+   "start": 710.25,
+   "end": 712.33
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Dann sprechen wir über die Aufgaben.",
+   "ar": "إذاً لنتحدث عن المهام.",
+   "start": 712.68,
+   "end": 715.84
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Wochen Bedenkzeit.",
+   "ar": "لديّ أسبوعان للتفكير.",
+   "start": 716.19,
+   "end": 718.99
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Wer keine Alternative hat, hat nur einen Chef.",
+   "ar": "ومن لا بديل لديه، لديه مدير واحد فقط.",
+   "start": 719.99,
+   "end": 723.79
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für ein Vorstellungsgespräch.",
+   "ar": "التمرين الأخير: ست جمل لمقابلة عمل.",
+   "start": 724.14,
+   "end": 728.9
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Ich arbeite seit elf Jahren in diesem Bereich.",
+   "ar": "أعمل منذ إحدى عشرة سنة في هذا المجال.",
+   "start": 729.25,
+   "end": 732.73
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ein Projekt ist schiefgegangen, und der Fehler war meine Entscheidung.",
+   "ar": "مشروع لم ينجح، والخطأ كان قراري.",
+   "start": 733.08,
+   "end": 738.0
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Meine Schwäche ist, dass ich zu viel übernehme.",
+   "ar": "ضعفي أنني أتحمل أكثر من اللازم.",
+   "start": 738.35,
+   "end": 741.91
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich habe eine Liste mit dem, was ich abgegeben habe.",
+   "ar": "لديّ قائمة بما سلّمته لغيري.",
+   "start": 742.26,
+   "end": 745.82
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Meine Gehaltsvorstellung liegt bei achtzigtausend.",
+   "ar": "توقعي للراتب ثمانون ألفاً.",
+   "start": 746.17,
+   "end": 749.69
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Die Firma, bei der ich mich beworben habe, gefällt mir.",
+   "ar": "الشركة التي تقدمت إليها تعجبني.",
+   "start": 750.04,
+   "end": 753.76
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 754.11,
+   "end": 760.59
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich arbeite seit elf Jahren in diesem Bereich.",
+   "ar": "الجملة الأولى: أعمل منذ إحدى عشرة سنة في هذا المجال.",
+   "start": 760.94,
+   "end": 765.86
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich arbeite seit elf Jahren in diesem Bereich. Ihre Runde.",
+   "ar": "ومرة أخرى: أعمل منذ إحدى عشرة سنة في هذا المجال. دوركم.",
+   "start": 766.21,
+   "end": 773.45
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Der Fehler war meine Entscheidung.",
+   "ar": "الجملة الثانية: الخطأ كان قراري.",
+   "start": 779.13,
+   "end": 783.53
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Fehler war meine Entscheidung. Ihre Runde.",
+   "ar": "ومرة أخرى: الخطأ كان قراري. دوركم.",
+   "start": 783.88,
+   "end": 789.44
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Nummer drei. Meine Schwäche ist, dass ich zu viel übernehme.",
+   "ar": "الجملة الثالثة: ضعفي أنني أتحمل أكثر من اللازم.",
+   "start": 795.12,
+   "end": 800.32
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Schwäche ist, dass ich zu viel übernehme. Ihre Runde.",
+   "ar": "ومرة أخرى: ضعفي أنني أتحمل أكثر من اللازم. دوركم.",
+   "start": 800.67,
+   "end": 807.63
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe eine Liste mit dem, was ich abgegeben habe.",
+   "ar": "الجملة الرابعة: لديّ قائمة بما سلّمته لغيري.",
+   "start": 813.31,
+   "end": 818.43
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine Liste mit dem, was ich abgegeben habe. Ihre Runde.",
+   "ar": "ومرة أخرى: لديّ قائمة بما سلّمته لغيري. دوركم.",
+   "start": 818.78,
+   "end": 824.3
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Meine Gehaltsvorstellung liegt bei achtzigtausend.",
+   "ar": "الجملة الخامسة: توقعي للراتب ثمانون ألفاً.",
+   "start": 829.98,
+   "end": 835.02
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Gehaltsvorstellung liegt bei achtzigtausend. Ihre Runde.",
+   "ar": "ومرة أخرى: توقعي للراتب ثمانون ألفاً. دوركم.",
+   "start": 835.37,
+   "end": 841.45
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Wie viel über der Spanne?",
+   "ar": "الجملة السادسة: كم أعلى من النطاق؟",
+   "start": 847.13,
+   "end": 850.33
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie viel über der Spanne? Ihre Runde.",
+   "ar": "ومرة أخرى: كم أعلى من النطاق؟ دوركم.",
+   "start": 850.68,
+   "end": 855.72
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Dann sprechen wir über die Aufgaben.",
+   "ar": "الجملة السابعة: إذاً لنتحدث عن المهام.",
+   "start": 861.4,
+   "end": 865.44
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Dann sprechen wir über die Aufgaben. Ihre Runde.",
+   "ar": "ومرة أخرى: إذاً لنتحدث عن المهام. دوركم.",
+   "start": 865.79,
+   "end": 871.23
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer acht. Die Firma, bei der ich war, war größer.",
+   "ar": "الجملة الثامنة: الشركة التي كنت فيها كانت أكبر.",
+   "start": 876.91,
+   "end": 881.03
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Firma, bei der ich war, war größer. Ihre Runde.",
+   "ar": "ومرة أخرى: الشركة التي كنت فيها كانت أكبر. دوركم.",
+   "start": 881.38,
+   "end": 887.74
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich habe zwei Wochen Bedenkzeit.",
+   "ar": "الجملة التاسعة: لديّ أسبوعان للتفكير.",
+   "start": 893.42,
+   "end": 897.46
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zwei Wochen Bedenkzeit. Ihre Runde.",
+   "ar": "ومرة أخرى: لديّ أسبوعان للتفكير. دوركم.",
+   "start": 897.81,
+   "end": 903.57
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Wer keine Alternative hat, hat nur einen Chef.",
+   "ar": "الجملة العاشرة: من لا بديل لديه، لديه مدير واحد فقط.",
+   "start": 909.25,
+   "end": 914.41
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wer keine Alternative hat, hat nur einen Chef. Ihre Runde.",
+   "ar": "ومرة أخرى: من لا بديل لديه، لديه مدير واحد فقط. دوركم.",
+   "start": 915.41,
+   "end": 921.93
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 927.61,
+   "end": 930.57
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt drei Antworten von neunzig Sekunden auf typische Fragen.",
+   "ar": "المهمة الأولى: اكتبوا ثلاثة أجوبة من تسعين ثانية لأسئلة معتادة.",
+   "start": 930.92,
+   "end": 937.08
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt eine Schwäche mit einem Beweis, in zwei Sätzen.",
+   "ar": "المهمة الثانية: اكتبوا ضعفاً مع دليل، في جملتين.",
+   "start": 937.43,
+   "end": 943.47
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreibt drei Relativsätze mit Präposition.",
+   "ar": "المهمة الثالثة: اكتبوا ثلاث جمل وصلية مع حرف جر.",
+   "start": 943.82,
+   "end": 948.98
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 949.33,
+   "end": 955.05
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 955.4,
+   "end": 960.16
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 960.51,
+   "end": 965.71
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge entscheidet sich Anna, und die Entscheidung ändert mehr als nur ihren Arbeitsplatz.",
+   "ar": "في الحلقة القادمة تتخذ آنا قرارها، والقرار يغيّر أكثر من مكان عملها.",
+   "start": 966.06,
+   "end": 973.26
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 973.61,
+   "end": 978.37
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 978.72,
+   "end": 984.6
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 984.95,
+   "end": 989.23
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau C1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتقدم الأول.",
+   "start": 989.58,
+   "end": 994.06
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 994.41,
+   "end": 998.17
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 998.52,
+   "end": 1003.76
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1004.11,
+   "end": 1007.55
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 1007.9,
+   "end": 1011.46
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "d2322c1d",
+  "prefix": "de-c1-ep16"
+ }
+}

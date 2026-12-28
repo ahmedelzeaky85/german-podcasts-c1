@@ -1,0 +1,41 @@
+{
+ "id": "de-c1-ep17",
+ "order": 17,
+ "level": "C1",
+ "language": "de",
+ "titleEn": "Die Bedingung",
+ "titleAr": "الشرط",
+ "durationSeconds": 1015.17,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24480038,
+   "sha256": "78acdbfcdb38e4b1ac633be253b6aaa99b63b930b86a12d1f2b6c5751d7c0b06"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17190422,
+   "sha256": "ae74f776be5a42995bbfe8794bfd714733c066382db50a12a55002f5af5815a0"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14029807,
+   "sha256": "a369c9e6d93a6f622a32fd60063bfc78529df7a01dc76d1794ea595a890d3cdd"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 196,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-c1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 196,
+  "ver": "37c5c37f",
+  "prefix": "de-c1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 20859,
+ "arVttSha256": "23045f096704c6c97670fd14ca0cb37db5abccdb18292baf86d0cf90abe38e33",
+ "arabicLatinLines": []
+}
